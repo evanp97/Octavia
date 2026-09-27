@@ -18,3 +18,7 @@ Outfit (identical in all three panels, dark-glamour aesthetic): a long tailored 
 
 Lighting & rendering: soft directional studio daylight from one side like a large window, gentle natural falloff, soft real shadows behind her. Face identical across all three panels, same anchors. Oxblood, black and gold palette, professional editorial photography quality.
 ```
+
+## Result (run 1): failed, don't reuse this route
+
+Soul 2.0 with the locked face attached (jobs `7ec9aa4a…`, `b47bd174…`, `57fc84c1…`, `6ec237bc…`, about 0.5 credits). All four ignored the three-panel layout and came back as single close-up portraits of **different women**. Soul 2.0 treats an attached image as a style/composition reference, not as the identity to keep, so it copied the close-up framing instead of the face. Use `02b-character-sheet-nano-banana-pro.md` instead: a reference-editing model that keeps the face, the way the anchor edits did.
