@@ -29,3 +29,14 @@ No people, no hands, no faces, no silhouettes, no reflections of people or camer
 - Book spines unreadable, no text anywhere
 - Tabletop clear in the centre, chair centred and empty
 - Lamp at frame-left, window at frame-right (so the key direction matches the video prompts)
+
+## Result (run 1)
+
+Soul Location, 4 images, about 0.5 credits. Jobs: 1 `2381a238-bb9b-4eb3-ad51-5928c4eee2ba`, 2 `2b684552-c39f-46f9-bcaf-1ccc1cd33fd2`, 3 `b6ee56dd-dc52-4881-affa-3c0c42ebb712`, 4 `fa97c453-e6a6-485e-8b0d-d118fb38382e`.
+
+- **1** (`refs/01-reading-room-candidate-1.png`): best layout: green chair centred, lamp left, window right, oval + small gilt mirror. But it drew the phone itself on a stand in the middle of the table, the cloth is bright red rather than oxblood, the upper wall is bright cream plaster rather than dark panelling, and there's crumpled paper on the floor.
+- **2**: chair is oxblood not green, a readable-looking plaque on the bookcase, a tray on the table. Out.
+- **3**: collage artefacts (inset thumbnails pasted over the table). Out.
+- **4** (`refs/01-reading-room-candidate-4.png`): best mood and colours: true oxblood velvet, walnut panelling, bookcase, both gilt mirrors, lamp left, curtained window right, dark calm upper third. But the table has a tray with the loupe and a cord in the foreground, a black telephone-like object and a folded cloth; the chair is very dark.
+
+Lesson: "the phone is propped on the table" gets drawn literally; describe the viewpoint without naming the phone.
