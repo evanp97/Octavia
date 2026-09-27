@@ -32,3 +32,7 @@ Preset **Vera** (`0c51919f-0756-5f8d-8169-026a339d8fd7`), speech_rate −10, mp3
 - B: pitch −4, job `e0a998af-478c-4cf2-8d14-561cf3fd9dbc` → `voice/03-vera-take-b-pitch-4.mp3` (~22 s)
 
 Both run longer than the ~15 s estimate: the "..." pauses come out long. For video lines (30 s cap), use fewer ellipses or speech_rate 0.
+
+## Locked
+
+**Take A.** Recipe for every future line: Seed Audio 1.0, preset **Vera** (`0c51919f-0756-5f8d-8169-026a339d8fd7`), **pitch_rate −2, speech_rate −10**, mp3, 44.1 kHz. Reference take: `voice/voice-LOCKED-vera-pitch-2.mp3` (job `d6193bf9-5ce1-4e28-8101-a66bc7c79157`).

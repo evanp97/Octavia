@@ -42,5 +42,5 @@ Long tailored oxblood velvet blazer with plain gold buttons, black fine-knit tur
 - [x] Face locked: `refs/face-anchor-LOCKED.png` (Soul Cinema `52f03d9a…` → anchors added with Nano Banana Pro `fd9100ff…`, mirrored → streak removed with Nano Banana Pro `1446a038…`). Log: `prompts/01-face-soul-cinema.md`, `01b-…`, `01c-…`
 - [x] Character sheet locked: `refs/character-sheet-LOCKED.png` (Nano Banana Pro job `86ffbab9-dee6-4efd-b0f6-02623af295cd`). Prompt: `prompts/02b-character-sheet-nano-banana-pro.md`; Soul 2.0 route failed, see `02-…`
 - [x] Location locked: reading room `locations/refs/reading-room-LOCKED.png` (job `ace83c29-63c9-4da9-99f9-948f9f9dec61`, use as @image2). Prompts: `locations/01-…` → `01b-…` → `01c-…` → `01d-…`
-- [ ] Voice locked
+- [x] Voice locked: Seed Audio preset Vera, pitch −2, speed −10 (`prompts/03-voice.md`, reference `voice/voice-LOCKED-vera-pitch-2.mp3`)
 - [ ] First 10 scripts
