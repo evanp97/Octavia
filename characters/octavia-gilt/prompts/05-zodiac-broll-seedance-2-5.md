@@ -52,3 +52,13 @@ SHOT BREAKDOWN:
 4.8–6.0s — brow settles; she keeps the lens a beat longer.
 6.0–7.0s — gaze drifts back down to the velvet, same pose as frame one.
 ```
+
+## Result (run 1, 720p, 7 s)
+
+Job `f70e2c1c-5365-4067-8f2b-849726e63645` → `videos/05-zodiac-broll-720p.mp4` (720×1280, 7.0 s).
+
+- Identity holds; at 720p the gold liner and the mole (high on her right cheekbone) are visible.
+- Lips closed throughout; hands empty and flat on the velvet; first and last frames match, so it loops.
+- Upper third calm (gilt oval mirror, painting, panelling): text-safe as asked. Lamp frame-left, window frame-right; the phone's stack of books sits at lower right.
+- The look-up and the half-smile land; the eyebrow raise is subtle.
+- Rings drift again: rings on both hands, more than three. Anchor not held.
