@@ -23,3 +23,12 @@ Ah. The Tower. ... Don't look at me like that, darling. You've spent three month
 ## Higgsfield
 
 Seed Audio 1.0 (`seed_audio`) speaks with a preset voice; it can't design a voice from the description above, so the description is the brief for picking a preset. About 0.3 credits per line. Once a take is picked, it can also be registered as a custom voice (`create_voice`) so every later line uses exactly that voice.
+
+## Takes (run 1)
+
+Preset **Vera** (`0c51919f-0756-5f8d-8169-026a339d8fd7`), speech_rate −10, mp3 44.1 kHz, 0.3 credits each.
+
+- A: pitch −2, job `d6193bf9-5ce1-4e28-8101-a66bc7c79157` → `voice/03-vera-take-a-pitch-2.mp3` (~26 s)
+- B: pitch −4, job `e0a998af-478c-4cf2-8d14-561cf3fd9dbc` → `voice/03-vera-take-b-pitch-4.mp3` (~22 s)
+
+Both run longer than the ~15 s estimate: the "..." pauses come out long. For video lines (30 s cap), use fewer ellipses or speech_rate 0.
