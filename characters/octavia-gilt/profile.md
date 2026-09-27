@@ -16,9 +16,9 @@ Daily tarot and horoscope character. Fictional AI persona, always disclosed as A
 ## Anchors (copy word for word into every prompt)
 
 1. **Signature anchor:** a small dark mole high on her right cheekbone
-2. **Second anchor:** exactly three thin gold rings stacked on her left index finger
+2. **Second anchor:** exactly three thin gold rings stacked on her right index finger
 
-(The gold hair streak was dropped on 2026-09-27: generators kept losing it or putting it on the wrong side. Hair is entirely jet-black.)
+(The gold hair streak was dropped on 2026-09-27: generators kept losing it or putting it on the wrong side. Hair is entirely jet-black. The rings moved from her left to her right index finger the same day, to match the locked character sheet.)
 
 **Makeup (fixed):** SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip.
 
