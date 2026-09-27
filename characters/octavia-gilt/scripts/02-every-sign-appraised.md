@@ -32,3 +32,11 @@ Your sign, valued by an auctioneer
 LOT 3 · GEMINI
 A matching pair that doesn't match.
 ```
+
+## Caption template
+
+`edit/zodiac-caption-template.ass` (ASS subtitles, 720×1280): hook in white serif at the top for the whole clip; the gold lot line fades in at 2.6 s and the italic verdict at 3.0 s, as her eyes reach the lens. Change the two lines per sign and burn in with ffmpeg:
+
+    ffmpeg -i videos/05-zodiac-broll-720p.mp4 -vf "ass=edit/zodiac-caption-template.ass" -c:a copy out.mp4
+
+Sample: `videos/05-zodiac-gemini-captioned-720p.mp4`.

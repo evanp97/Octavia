@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,DejaVu Serif,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2.5,1.5,8,50,50,70,1
+Style: Lot,DejaVu Sans,30,&H0037AFD4,&H0037AFD4,&H00000000,&H80000000,1,0,0,0,100,100,4,0,1,2,1.2,8,50,50,165,1
+Style: Verdict,DejaVu Serif,36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,1,0,0,100,100,0,0,1,2.5,1.5,8,60,60,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:07.04,Hook,,0,0,0,,Your sign, valued by an auctioneer
+Dialogue: 0,0:00:02.60,0:00:07.04,Lot,,0,0,0,,{\fad(300,0)}LOT 3 · GEMINI
+Dialogue: 0,0:00:03.00,0:00:07.04,Verdict,,0,0,0,,{\fad(300,0)}A matching pair\Nthat doesn't match.
