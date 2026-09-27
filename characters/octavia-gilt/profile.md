@@ -40,6 +40,6 @@ Long tailored oxblood velvet blazer with plain gold buttons, black fine-knit tur
 
 - [ ] Face locked (Soul Cinema): `prompts/01-face-soul-cinema.md`
 - [ ] Character sheet locked (Soul 2.0): `prompts/02-character-sheet-soul2.md`
-- [ ] Locations: reading room (dim antique study, gilt mirrors, velvet-covered table)
+- [ ] Locations: reading room (dim antique study, gilt mirrors, velvet-covered table): `locations/01-reading-room-soul-cinema.md`
 - [ ] Voice locked
 - [ ] First 10 scripts
