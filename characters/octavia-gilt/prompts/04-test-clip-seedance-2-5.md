@@ -7,7 +7,7 @@ References (attach in this order):
 - `@image2` reading room: `locations/refs/reading-room-LOCKED.png`, job `ace83c29-63c9-4da9-99f9-948f9f9dec61`
 - `@audio1` voice line below, generated with the locked voice (Vera, pitch −2, speed −10)
 
-## Voice line (@audio1, about 8 s)
+## Voice line (@audio1, 9.1 s)
 
 ```
 Ah. The Tower. Something falls this week. Let it. The cards don't lie, darling. You do.
@@ -68,12 +68,16 @@ Audio: lip-sync exactly to @audio1; lips completely still when the audio is sile
 
 Mood & tempo: dry, intimate, unhurried.
 
-SHOT BREAKDOWN:
-0.0–0.8s — settle-wobble; she looks down at the table.
-0.8–2.5s — "Ah. The Tower." eyes rise to the lens.
-2.5–4.5s — "Something falls this week." holds the lens.
-4.5–5.5s — "Let it." one-shoulder shrug.
-5.5–7.5s — "The cards don't lie, darling." eases back.
-7.5–8.5s — "You do." THE SIGNATURE: the left eyebrow slowly rises.
-8.5–10.0s — silent hold on her look into the lens, lips still, a single slow blink.
+SHOT BREAKDOWN (audio runs 0.0–9.1s):
+0.0–1.0s — one soft settle-wobble as the phone finds its lean; "Ah." she glances down at the table.
+1.0–2.3s — "The Tower." eyes rise to the lens, deadpan.
+2.3–4.6s — "Something falls this week." holds the lens.
+4.6–5.8s — "Let it." one-shoulder shrug.
+5.8–8.0s — "The cards don't lie, darling." eases back a fraction.
+8.0–9.1s — "You do." THE SIGNATURE: the left eyebrow slowly rises.
+9.1–10.0s — silent hold on her look into the lens, lips still.
 ```
+
+## Voice line generated
+
+Job `e34ba690-578a-45e8-b385-14f2c55b74e9`, 0.3 credits, 9.12 s → `voice/04-test-line.mp3`.
