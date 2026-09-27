@@ -1,6 +1,6 @@
-# Octavia Gilt — reading room (location still, Soul Cinema)
+# Octavia Gilt — reading room (location still, Soul Location)
 
-Her main set: the room where she sits across the table from the phone and reads the card of the day. Generate in Higgsfield **Soul Cinema**, **9:16**. Pick one and use it as `@image2` in every reading-room video. Never regenerate once picked.
+Her main set: the room where she sits across the table from the phone and reads the card of the day. Generate in Higgsfield **Soul Location** (its model for empty scenes), **9:16**. Pick one and use it as `@image2` in every reading-room video. Never regenerate once picked.
 
 Planned light for the videos (the still is lit to match):
 - **Key:** warm table lamp with a pleated amber silk shade, on the table at frame-left, lighting her face from the left
