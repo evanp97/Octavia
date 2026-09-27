@@ -18,3 +18,9 @@ Edit the attached photograph. Keep the woman's face, bone structure, skin textur
 3. EYELINER: fine winged metallic gold liner on both upper lids: a thin line of metallic gold along the upper lash line on both eyes, ending in a short sharp wing at the outer corners, symmetrical on both eyes. Replace the black liner and the stray gold fleck with this; mascara and lower lashes stay natural.
 
 Photorealistic result, completely matte unretouched natural skin with visible pores, no smoothing, no beautifying, no de-ageing, preserve the original lighting, grain and colours.
+
+## Result (run 1)
+
+Jobs `f15c0cfc-aafb-4468-9b8c-aec1ff79b737` (A) and `fd9100ff-890e-42ad-a164-7161b811de44` (B), 2 credits in total. Both kept the face and added the gold winged liner, but put the streak and the mole on the **wrong sides** (streak at her right temple, mole on her left cheek), despite the "her left = right side of image" wording. Fix: **mirror the image horizontally**, which puts both anchors on the correct side at no cost. The mirrored versions are `refs/01b-face-anchor-candidate-a.png` and `-b.png`.
+
+Known flaw in both: blotchy, patchy discolouration on the neck (already faint in the raw). Doesn't affect the face; the default turtleneck covers it.
