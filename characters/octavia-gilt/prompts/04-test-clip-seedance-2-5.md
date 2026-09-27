@@ -92,3 +92,5 @@ Job `35f2863e-af50-475a-a523-c1c5b60f813e`, 480p, 10.0 s → `videos/04-test-cli
 - Light is more even and frontal than asked (the lamp key on her left side is weak).
 - Rings: only one ring visible on her right hand. Mole: not readable at 480p.
 - **Audio:** the soundtrack's loudness pattern only loosely matches the supplied line (correlation 0.30, speech runs 0.0–9.8 s vs 9.1 s supplied). Seedance may have re-voiced the line from the reference rather than using the file as-is. Needs a listen: exact words? Vera's voice?
+
+**Approved by listening:** the words are exact and the voice is Vera. The loose loudness match was Seedance's own mix and timing, not a re-voicing problem. This prompt structure + `omni_reference` with character sheet, location still and a Seed Audio line is the approved pipeline for talking clips. Cost reference: Seedance 2.5 at 480p ≈ 3.25 credits/s (10 s = 32.5); 720p = 7/s; 1080p = 12/s.
