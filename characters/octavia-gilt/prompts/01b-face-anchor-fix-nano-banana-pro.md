@@ -21,6 +21,6 @@ Photorealistic result, completely matte unretouched natural skin with visible po
 
 ## Result (run 1)
 
-Jobs `f15c0cfc-aafb-4468-9b8c-aec1ff79b737` (A) and `fd9100ff-890e-42ad-a164-7161b811de44` (B), 2 credits in total. Both kept the face and added the gold winged liner, but put the streak and the mole on the **wrong sides** (streak at her right temple, mole on her left cheek), despite the "her left = right side of image" wording. Fix: **mirror the image horizontally**, which puts both anchors on the correct side at no cost. The mirrored versions are `refs/01b-face-anchor-candidate-a.png` and `-b.png`.
+Jobs `f15c0cfc-aafb-4468-9b8c-aec1ff79b737` (A) and `fd9100ff-890e-42ad-a164-7161b811de44` (B), 4 credits in total (2 per image). Both kept the face and added the gold winged liner, but put the streak and the mole on the **wrong sides** (streak at her right temple, mole on her left cheek), despite the "her left = right side of image" wording. Fix: **mirror the image horizontally**, which puts both anchors on the correct side at no cost. The mirrored versions are `refs/01b-face-anchor-candidate-a.png` and `-b.png`.
 
 Known flaw in both: blotchy, patchy discolouration on the neck (already faint in the raw). Doesn't affect the face; the default turtleneck covers it.
