@@ -81,3 +81,14 @@ SHOT BREAKDOWN (audio runs 0.0–9.1s):
 ## Voice line generated
 
 Job `e34ba690-578a-45e8-b385-14f2c55b74e9`, 0.3 credits, 9.12 s → `voice/04-test-line.mp3`.
+
+## Result (run 1)
+
+Job `35f2863e-af50-475a-a523-c1c5b60f813e`, 480p, 10.0 s → `videos/04-test-clip-480p.mp4`. Also offered the "IN THE DARK" preset; declined, generated literally.
+
+- Identity holds across the take: bob, oxblood lip, blazer, turtleneck, sun pendant. Reads late fifties.
+- Room matches the locked still: bookcase, gilt oval mirror, dark still-life, lamp frame-left, wingback chair, oxblood velvet. She reads as sitting in it, not pasted.
+- Hands stay empty, resting on the velvet. A stack of old books at lower-left (the phone's prop) appeared — a nice UGC touch.
+- Light is more even and frontal than asked (the lamp key on her left side is weak).
+- Rings: only one ring visible on her right hand. Mole: not readable at 480p.
+- **Audio:** the soundtrack's loudness pattern only loosely matches the supplied line (correlation 0.30, speech runs 0.0–9.8 s vs 9.1 s supplied). Seedance may have re-voiced the line from the reference rather than using the file as-is. Needs a listen: exact words? Vera's voice?
