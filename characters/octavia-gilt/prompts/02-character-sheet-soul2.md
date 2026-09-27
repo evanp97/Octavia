@@ -1,6 +1,6 @@
 # Octavia Gilt — 3-panel character sheet (Soul 2.0)
 
-In Higgsfield **Soul 2.0**, attach the locked face `refs/face-anchor-LOCKED.png` as the reference image, 16:9, 2k. Hands are empty on purpose: cards are added in editing.
+In Higgsfield **Soul 2.0**, attach the locked face `refs/face-anchor-LOCKED.png` (Higgsfield job `1446a038-2b1e-4978-a5d0-1dc08a3d0fb5`) as the reference image, 16:9, 2k. Hands are empty on purpose: cards are added in editing.
 
 If she looks too young: ask for her a few years older. If the mole or rings drop out of a panel: reroll.
 
