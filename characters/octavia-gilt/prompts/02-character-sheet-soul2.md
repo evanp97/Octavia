@@ -1,6 +1,6 @@
 # Octavia Gilt — 3-panel character sheet (Soul 2.0)
 
-In Higgsfield **Soul 2.0**, attach the locked face as reference, 16:9. Hands are empty on purpose: cards are added in editing.
+In Higgsfield **Soul 2.0**, attach the locked face `refs/face-anchor-LOCKED.png` as the reference image, 16:9, 2k. Hands are empty on purpose: cards are added in editing.
 
 If she looks too young: ask for her a few years older. If the gold streak or rings drop out of a panel: reroll.
 
@@ -12,7 +12,7 @@ Panel 2 (center third) — Side profile MEDIUM bust portrait: strict 90-degree p
 Panel 3 (right third) — Frontal MEDIUM bust portrait: calm appraising gaze into the lens, left eyebrow very slightly raised, the faintest amused tension at one corner of the lips, gold temple streak visible, the SAME blazer and turtleneck.
 Important framing rule for panels 2 and 3: face occupies upper-middle third of the panel, shoulders and upper chest fully showing, NO tight extreme face crops.
 
-Character — strict facial consistency: high cheekbones, long elegant straight nose, defined jaw, dark brown heavy-lidded eyes, fine crow's feet and soft lines around the mouth. (signature anchor — a single metallic gold streak at her left temple; second anchor — a small dark mole high on her right cheekbone; third anchor — exactly three thin gold rings stacked on her left index finger.) SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip. Slim upright build. Realistic human anatomy, five fingers per hand.
+Character — strict facial consistency, face identical to the reference photo: genuinely mature 58-year-old Southern European woman with warm olive skin, clearly reads LATE FIFTIES — NOT thirty, NOT forty. High cheekbones, long elegant straight nose, defined jaw, dark brown heavy-lidded eyes, fine crow's feet and soft lines around the mouth. Glossy jet-black blunt chin-length bob. (signature anchor — a single metallic gold streak at her left temple; second anchor — a small dark mole high on her right cheekbone; third anchor — exactly three thin gold rings stacked on her left index finger.) SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip. Slim upright build. Realistic human anatomy, five fingers per hand.
 
 Outfit (identical in all three panels, dark-glamour aesthetic): a long tailored oxblood velvet blazer with plain gold buttons, a black fine-knit TURTLENECK, black high-waisted wide-leg trousers, black pointed ankle boots, no logos; small gold hoop earrings; one round gold pendant with an original abstract sun design. Modest fully-clothed editorial styling, opaque thick fabric only, fully covering torso.
 
