@@ -15,6 +15,6 @@ Change only these things:
 
 No people, no reflections of people or cameras anywhere. Photorealistic result, preserve the original lighting, grain and colours.
 
-## Result: locked
+## Result
 
-Job `7ce6f38b-fc70-423a-9e3b-5e9237d8eb83`, 2 credits. Tabletop fully bare; the rectangular mirror is now a dark floral still life in the same gilt frame; the high oval mirror, lamp (left), window (right), chair, bookcase and light unchanged. Saved as `locations/refs/reading-room-LOCKED.png`. Use this job ID as `@image2` in reading-room video prompts. The lamp's key light comes from frame-left, the window fill from frame-right.
+Job `7ce6f38b-fc70-423a-9e3b-5e9237d8eb83`, 2 credits. Tabletop fully bare; the rectangular mirror is now a dark floral still life in the same gilt frame; the high oval mirror, lamp (left), window (right), chair, bookcase and light unchanged. Saved as `locations/refs/01b-reading-room-cleanup.png`; superseded by the top-left fix (`01c-…`). The lamp's key light comes from frame-left, the window fill from frame-right.
