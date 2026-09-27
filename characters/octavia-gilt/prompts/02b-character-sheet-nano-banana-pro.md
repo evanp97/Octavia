@@ -16,3 +16,11 @@ Panels 2 and 3: face in the upper-middle third, shoulders and upper chest fully 
 Outfit, identical in all three panels: a long tailored oxblood velvet blazer with plain gold buttons, a black fine-knit TURTLENECK, black high-waisted wide-leg trousers, black pointed ankle boots, small gold hoop earrings, one round gold pendant with an original abstract sun design. Modest, fully clothed, opaque fabrics. Her hands are empty in every panel.
 
 Soft directional studio daylight from one side like a large window, gentle falloff. Editorial photography, completely matte unretouched natural skin with visible pores, no smoothing, no beautifying, no de-ageing. Single subject only, one person per panel, no props, no furniture, no text, no logos, no watermark, no borders. Original character, no resemblance to any real person.
+
+## Result (run 1)
+
+Job `86ffbab9-dee6-4efd-b0f6-02623af295cd`, 2 credits (asked for 2 variations, Higgsfield returned 1). Saved as `refs/02b-character-sheet-candidate.png`.
+
+- Layout, outfit, sun pendant, boots, hoops: all correct and identical across panels
+- Face matches the locked face in all three panels; mole on her right cheekbone in the profile and frontal panels; gold liner; oxblood lip; brows level
+- **Rings wrong:** they're on her RIGHT hand (her left is in the pocket) and spread one per finger across three fingers, not stacked on the index finger
