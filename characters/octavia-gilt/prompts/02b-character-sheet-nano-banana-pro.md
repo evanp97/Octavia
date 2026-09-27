@@ -5,10 +5,10 @@ Replaces the Soul 2.0 route (see the result note in `02-character-sheet-soul2.md
 ```
 Using the woman in the attached photo, create a three-panel character reference sheet of that exact same woman, 16:9. Her face must be identical to the attached photo in every panel: same bone structure, same age, same skin, same wrinkles, same eyes, same makeup, same hair; the same person photographed three times. Only her pose, framing and clothes change.
 
-She is a genuinely mature 58-year-old Southern European woman with warm olive skin, clearly reads LATE FIFTIES — NOT thirty, NOT forty. High cheekbones, long elegant straight nose, defined jaw, dark brown heavy-lidded eyes, fine crow's feet and soft lines around the mouth. Glossy jet-black blunt chin-length bob, entirely jet-black. (signature anchor — a small dark mole high on her right cheekbone; second anchor — exactly three thin gold rings stacked on her right index finger.) SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip. Slim upright build. Realistic human anatomy, five fingers per hand.
+She is a genuinely mature 58-year-old Southern European woman with warm olive skin, clearly reads LATE FIFTIES — NOT thirty, NOT forty. High cheekbones, long elegant straight nose, defined jaw, dark brown heavy-lidded eyes, fine crow's feet and soft lines around the mouth. Glossy jet-black blunt chin-length bob, entirely jet-black. (signature anchor — a small dark mole high on her right cheekbone; second anchor — three thin gold rings on her right hand, one each on her index, middle and ring fingers.) SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip. Slim upright build. Realistic human anatomy, five fingers per hand.
 
 Layout, three panels side by side on one neutral mid-grey seamless studio backdrop with a soft mottled texture, she stands well in front of it with a soft natural shadow behind her:
-Panel 1 (left third) — FULL BODY, head to toe, both feet visible, standing: weight on one leg, left hand in her blazer pocket, right hand relaxed at her side showing exactly three thin gold rings stacked on her right index finger, a dry knowing expression.
+Panel 1 (left third) — FULL BODY, head to toe, both feet visible, standing: weight on one leg, left hand in her blazer pocket, right hand relaxed at her side showing three thin gold rings on her right hand, one each on her index, middle and ring fingers, a dry knowing expression.
 Panel 2 (center third) — SIDE PROFILE medium bust portrait, strict 90-degree profile, upper chest to top of head, showing the blunt bob line and her right cheek with the small dark mole.
 Panel 3 (right third) — FRONTAL medium bust portrait: calm appraising gaze into the lens, both brows relaxed and level, the faintest amused tension at one corner of the lips, the small dark mole visible.
 Panels 2 and 3: face in the upper-middle third, shoulders and upper chest fully showing, no tight face crops.
@@ -24,3 +24,7 @@ Job `86ffbab9-dee6-4efd-b0f6-02623af295cd`, 2 credits (asked for 2 variations, H
 - Layout, outfit, sun pendant, boots, hoops: all correct and identical across panels
 - Face matches the locked face in all three panels; mole on her right cheekbone in the profile and frontal panels; gold liner; oxblood lip; brows level
 - **Rings wrong:** they're on her RIGHT hand (her left is in the pocket) and spread one per finger across three fingers, not stacked on the index finger
+
+## Locked
+
+Locked as-is as `refs/character-sheet-LOCKED.png`. The ring anchor was changed to match it ("three thin gold rings on her right hand, one each on her index, middle and ring fingers") after a stacking edit failed (`02c-…`). Use Higgsfield job `86ffbab9-dee6-4efd-b0f6-02623af295cd` as @image1 in video prompts.

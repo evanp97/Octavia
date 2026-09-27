@@ -16,9 +16,9 @@ Daily tarot and horoscope character. Fictional AI persona, always disclosed as A
 ## Anchors (copy word for word into every prompt)
 
 1. **Signature anchor:** a small dark mole high on her right cheekbone
-2. **Second anchor:** exactly three thin gold rings stacked on her right index finger
+2. **Second anchor:** three thin gold rings on her right hand, one each on her index, middle and ring fingers
 
-(The gold hair streak was dropped on 2026-09-27: generators kept losing it or putting it on the wrong side. Hair is entirely jet-black. The rings moved from her left to her right index finger the same day, to match the locked character sheet.)
+(The gold hair streak was dropped on 2026-09-27: generators kept losing it or putting it on the wrong side. Hair is entirely jet-black. The rings changed the same day to match the locked character sheet: right hand, one ring each on index, middle and ring fingers, the arrangement the generators kept producing.)
 
 **Makeup (fixed):** SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip.
 
@@ -40,7 +40,7 @@ Long tailored oxblood velvet blazer with plain gold buttons, black fine-knit tur
 ## Status
 
 - [x] Face locked: `refs/face-anchor-LOCKED.png` (Soul Cinema `52f03d9a…` → anchors added with Nano Banana Pro `fd9100ff…`, mirrored → streak removed with Nano Banana Pro `1446a038…`). Log: `prompts/01-face-soul-cinema.md`, `01b-…`, `01c-…`
-- [ ] Character sheet locked (Soul 2.0): `prompts/02-character-sheet-soul2.md`
+- [x] Character sheet locked: `refs/character-sheet-LOCKED.png` (Nano Banana Pro job `86ffbab9-dee6-4efd-b0f6-02623af295cd`). Prompt: `prompts/02b-character-sheet-nano-banana-pro.md`; Soul 2.0 route failed, see `02-…`
 - [ ] Locations: reading room (dim antique study, gilt mirrors, velvet-covered table): `locations/01-reading-room-soul-cinema.md`
 - [ ] Voice locked
 - [ ] First 10 scripts
