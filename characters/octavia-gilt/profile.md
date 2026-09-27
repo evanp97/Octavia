@@ -9,15 +9,16 @@ Daily tarot and horoscope character. Fictional AI persona, always disclosed as A
 - **Backstory:** Former auction-house appraiser. Spent thirty years telling people what their heirlooms were really worth. Now she appraises your week.
 - **Why she's online:** Her niece set up the account after Octavia read her cards at Christmas. The reading called the boyfriend "costume jewellery." He was gone by New Year.
 - **USP:** Everyone else in the niche is soft and ethereal. Octavia is sharp, dry and funny, and tells you the card you don't want to hear.
-- **Look in one line:** Jet-black blunt bob with a streak of gold, gold eyeliner, oxblood velvet blazer.
+- **Look in one line:** Jet-black blunt bob, gold eyeliner, oxblood velvet blazer.
 - **Catchphrase (sign-off):** "The cards don't lie, darling. You do."
 - **Bio:** Octavia Gilt | Daily Tarot · I appraise your week 🔮 Your AI oracle
 
 ## Anchors (copy word for word into every prompt)
 
-1. **Signature anchor:** a single metallic gold streak at her left temple
-2. **Second anchor:** a small dark mole high on her right cheekbone
-3. **Third anchor:** exactly three thin gold rings stacked on her left index finger
+1. **Signature anchor:** a small dark mole high on her right cheekbone
+2. **Second anchor:** exactly three thin gold rings stacked on her left index finger
+
+(The gold hair streak was dropped on 2026-09-27: generators kept losing it or putting it on the wrong side. Hair is entirely jet-black.)
 
 **Makeup (fixed):** SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip.
 
@@ -38,8 +39,8 @@ Long tailored oxblood velvet blazer with plain gold buttons, black fine-knit tur
 
 ## Status
 
-- [ ] Face locked (Soul Cinema): `prompts/01-face-soul-cinema.md`
+- [x] Face locked: `refs/face-anchor-LOCKED.png` (Soul Cinema `52f03d9a…` → anchors added with Nano Banana Pro `fd9100ff…`, mirrored → streak removed with Nano Banana Pro `1446a038…`). Log: `prompts/01-face-soul-cinema.md`, `01b-…`, `01c-…`
 - [ ] Character sheet locked (Soul 2.0): `prompts/02-character-sheet-soul2.md`
-- [ ] Locations: reading room (dim antique study, gilt mirrors, velvet-covered table)
+- [ ] Locations: reading room (dim antique study, gilt mirrors, velvet-covered table): `locations/01-reading-room-soul-cinema.md`
 - [ ] Voice locked
 - [ ] First 10 scripts
