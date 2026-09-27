@@ -7,6 +7,6 @@ Edit the attached photograph of an antique reading room. Change ONLY the top-lef
 
 Keep everything else EXACTLY as it is: the bookcase and its books, the gilt oval mirror, the gilt-framed dark still-life painting, the empty green velvet wingback chair, the bare oxblood velvet table, the brass lamp with its amber shade on the left, the curtained window on the right, framing, lighting, colours and grain. No people, no reflections of people, no text. Photorealistic result.
 
-## Result: locked
+## Result
 
-Job `80b9a995-f26e-48b8-986c-9d4c856d4aa0`, 2 credits. The floating plaster block and the white box are gone: carved dark walnut panelling above the bookcase, two old books lying on top. Rest unchanged. Saved as `locations/refs/reading-room-LOCKED.png`. Use this job ID as `@image2` in reading-room video prompts. Key light: the lamp at frame-left; fill: the window at frame-right.
+Job `80b9a995-f26e-48b8-986c-9d4c856d4aa0`, 2 credits. The floating plaster block and the white box are gone: carved dark walnut panelling above the bookcase, two old books lying on top. Rest unchanged. Saved as `locations/refs/01c-reading-room-top-left-fix.png`; superseded by the bookcase fix (`01d-…`).
