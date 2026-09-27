@@ -1,6 +1,6 @@
 # Octavia Gilt — silent appraisal b-roll (Seedance 2.5)
 
-Reusable clip for the "Every sign, appraised" series (`scripts/02-every-sign-appraised.md`), pick-a-pile posts and weekly horoscopes. **Seedance 2.5**, `omni_reference`, 9:16, **480p**, 8 s, no dialogue. Captions added in editing.
+Reusable clip for the "Every sign, appraised" series (`scripts/02-every-sign-appraised.md`), pick-a-pile posts and weekly horoscopes. **Seedance 2.5**, `omni_reference`, 9:16, **720p**, 7 s, no dialogue (first run; 480p/8 s is the cheaper option). Captions added in editing.
 
 References (attach in this order):
 - `@image1` character sheet: `refs/character-sheet-LOCKED.png`, Higgsfield job `86ffbab9-dee6-4efd-b0f6-02623af295cd`
@@ -38,7 +38,7 @@ Composition: TEXT-SAFE FRAME: upper third visually calm (dark panelling, the gil
 Consistency: face and identity match @image1 100% for the entire take; the mole stays high on her right cheekbone; hair stays entirely jet-black; room matches @image2.
 
 Editing: one continuous take, no cuts. Loop-friendly: the last frame matches the first.
-Technical: 9:16 vertical, 8 seconds.
+Technical: 9:16 vertical, 7 seconds.
 ON-SCREEN TEXT: none. (Added in post.)
 
 Audio: NO dialogue anywhere — ambient SFX only, soft and ducked: the slow tick of a mantel clock, the faint crackle of the lamp bulb, one soft creak of the chair as she lifts her eyes, a distant muffled street outside the window. No music, no voices.
@@ -46,9 +46,9 @@ Audio: NO dialogue anywhere — ambient SFX only, soft and ducked: the slow tick
 Mood & tempo: dry, amused, unhurried.
 
 SHOT BREAKDOWN:
-0.0–2.0s — eyes down on the velvet, still, as if reading.
-2.0–3.5s — eyes lift slowly to the lens.
-3.5–5.5s — THE SIGNATURE: the left eyebrow slowly rises, faint amused tension at one corner of the closed lips; holds.
-5.5–7.0s — brow settles; she keeps the lens a beat longer.
-7.0–8.0s — gaze drifts back down to the velvet, same pose as frame one.
+0.0–1.5s — eyes down on the velvet, still, as if reading.
+1.5–3.0s — eyes lift slowly to the lens.
+3.0–4.8s — THE SIGNATURE: the left eyebrow slowly rises, faint amused tension at one corner of the closed lips; holds.
+4.8–6.0s — brow settles; she keeps the lens a beat longer.
+6.0–7.0s — gaze drifts back down to the velvet, same pose as frame one.
 ```
