@@ -8,20 +8,22 @@ Free (no credits): the silent b-roll played twice (14 s) with captions burned in
 On screen:
 - Save this. Come back Friday and tell me I was wrong.
 - THIS WEEK
-  1. Venus goes retrograde Saturday. Brace yourself.
-  2. Someone texts "k" and you'll overthink it.
-  3. A plan gets cancelled and you'll be relieved.
+  1. Mars in Leo. Confidence up. Ego, also up.
+  2. Mercury in Scorpio. You'll read every receipt.
+  3. Saturday's Cancer moon: you'll cry at an advert.
+
+Sky this week (checked): Mars entered Leo 27 Sep (to 25 Nov); Mercury enters Scorpio Wed 30 Sep; Last Quarter Moon in Cancer Sat 3 Oct; Venus retrograde starts Sat 3 Oct.
 
 ## Post caption (paste)
 
 ```
 Three calls for your week. Save this and come back Friday to tell me I was wrong.
 
-Venus retrograde starts Saturday, darling. Behave.
+Mars in Leo, Mercury into Scorpio on Wednesday, a Cancer moon on Saturday. And Venus goes retrograde the same day, darling. Behave.
 
 Entertainment only. I'm an AI creator.
 
-#tarot #astrology #horoscope #libraseason #venusretrograde #tarottok #witchtok
+#tarot #astrology #horoscope #libraseason #marsinleo #mercuryinscorpio #venusretrograde #tarottok #witchtok
 ```
 
 ## Before posting
