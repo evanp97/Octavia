@@ -65,6 +65,23 @@ A dry, unimpressed woman in her late fifties speaking to a phone camera propped 
 
 **Kling MCP check (2026-09-28):** connector `https://kling.ai/mcp` connected and authorised (MCP 1.3.3, account on the free NORMAL tier, 0 credits). It exposes text/image-to-image, text/image-to-video (Kling 2.5, 2.6, o1, 3.0, 3.0 Omni, 3.0 Turbo), motion control and Elements, all at 720p on this tier. **No AI Avatar / lip-sync tool and no audio input**: the video models only generate their own audio. So this Step 1 test (Avatar 2.0 with our uploaded mp3) has to be run on the kling.ai website, not through the connector.
 
+### Kling result (run 1, 2026-09-28)
+
+Kling AI Avatar on kling.ai, free account: **720p only** (1080p is VIP), 32 credits, start frame + `voice/07-test-line-kling-8s.mp3` + the prompt above. Output 720×1280, 30 fps, 8.27 s, "KlingAI" watermark bottom-right (free tier) → `videos/07-test-kling-avatar2-720p.mp4`. 34 bonus credits left.
+
+- **Voice untouched:** soundtrack envelope matches the uploaded mp3 at 0.98 correlation, same loudness (Seedance was 0.30). Kling uses the file as-is.
+- **Identity:** holds for the whole take; bob, oxblood lip, gold liner, blazer, sun pendant; mole on her right cheekbone visible; reads late fifties.
+- **Lip-sync:** needs a watch with sound. A rough mouth-motion vs audio measure peaks at about 2 frames' delay, which is plausible but not proof.
+- **Problem 1, our prompt's fault:** "speaking to a phone camera propped on the table" made Kling draw a **phone lying on the table** from about 3 s, screen glowing. Retake prompt must not mention a phone.
+- **Problem 2:** eyes closed or half-closed in a lot of frames (the "glances down" beat read as closing her eyes). Reads sleepy rather than appraising.
+- Hands: empty, but her left hand makes a small gesture over the right in the first second.
+
+Retake prompt (if spending the remaining 32 credits):
+
+```
+A dry, unimpressed woman in her late fifties talking straight to camera. Unhurried, deadpan, amused. Eyes open and fixed on the lens almost the whole time, heavy-lidded but alert; natural blinks only. A small shrug of one shoulder midway. On the final words her LEFT eyebrow slowly rises, with the faintest amused tension at one corner of her lips. Both hands stay still, resting flat on the velvet table. Nothing else on the table. Camera locked, no zoom, no cuts. Face and features stay identical to the photo throughout.
+```
+
 ## Step 2 — HeyGen: Avatar IV / Photo to Video (heygen.com)
 
 Needs a paid plan: Avatar IV isn't on the free plan (Creator is about $29/month). A 9-second clip uses only a small share of the monthly credits.
