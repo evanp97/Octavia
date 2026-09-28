@@ -37,7 +37,11 @@ IMAGE QUALITY: clean modern flagship phone photo, sharp, no film grain, no cinem
 
 Check before using: mouth closed, mole on her right cheekbone (image-left), three rings on her right hand, hair all black, face sharp. If the mole comes out on the wrong side, mirror the image (it worked for the face anchor). Save as `refs/start-frame-9x16.png`.
 
-**Run 1:** job `429746c3-e81d-4fb7-9db8-2f52c2a9376c`, Nano Banana Pro, 2k, 1536×2752. Not yet checked against the list above, and not yet saved into `refs/` (download it from Higgsfield).
+**Run 1:** job `429746c3-e81d-4fb7-9db8-2f52c2a9376c`, Nano Banana Pro, 2k, 1536×2752, 2 credits. Checked: mouth closed ✓, mole high on her right cheekbone (image-left) ✓, hair all black ✓, hands empty ✓, lamp left / window right ✓. **Failed framing:** a wide shot (she's small, the table fills the bottom 60%) despite the medium close-up prompt. **Rings wrong:** one on her right hand, three on her left.
+
+Framing fixed for free by cropping to mid-chest-up 9:16 (788×1401 from the original, scaled to 1080×1920; lamp itself cropped out).
+
+**Run 2 (ring fix on the crop):** Nano Banana Pro edit, media `8ba3b664-7cdd-4294-9df0-9da7f05ea003` (the crop) → job `a50ba704-5176-43ac-bb1e-62e81f1ea850`, 1536×2752, 2 credits. Ring edit **failed**: rings unchanged (one on the right hand, three on the left). Everything else unchanged; native 2k, so sharper than the scaled crop. Both carry a faint dot texture from the original render (invisible at phone size).
 
 ## Step 1 — Kling: AI Avatar 2.0 (kling.ai)
 
