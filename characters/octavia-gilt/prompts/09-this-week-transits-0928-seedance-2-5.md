@@ -4,7 +4,8 @@
 
 - [x] Character sheet ref: Higgsfield job `86ffbab9-dee6-4efd-b0f6-02623af295cd`
 - [x] Reading room ref: job `ace83c29-63c9-4da9-99f9-948f9f9dec61`
-- [ ] Card images saved in `cards/` and uploaded to Higgsfield (media ids noted here): Strength `RWS_Tarot_08_Strength.jpg`, The Magician `RWS_Tarot_01_Magician.jpg`, The Chariot `RWS_Tarot_07_Chariot.jpg` (Wikimedia Commons, public domain)
+- [x] Card images saved in `cards/` and uploaded to Higgsfield (confirmed 28 Sep): Strength `RWS_Tarot_08_Strength.jpg` → `ed064114-e554-4dd9-8442-002dbdd19eb7`, The Magician `RWS_Tarot_01_Magician.jpg` → `9db51f57-2250-4ff9-9052-79960a8557a5`, The Chariot `RWS_Tarot_07_Chariot.jpg` → `c391e41d-b630-42ca-b703-9ce1a0c9d8ba` (Wikimedia Commons, public domain; see `cards/README.md`)
+- [x] Deck back (every clip, @image4): 1909 "Roses and Lilies" back `RWS_Tarot_back_roses_and_lilies.jpg` → `4ad23357-3f30-4c20-9129-885c58f9d4a9`
 - [x] Script lines final (`scripts/08-this-week-transits-0928-talking.md`)
 - [ ] Voice lines generated, padded with ~1.5 s lead silence, measured ≤ 12 s, uploaded
 - [ ] Shot breakdown fitted to the measured audio
@@ -41,13 +42,14 @@ TOP PRIORITY (read first):
 1. Face and identity match @image1 100% for the entire take: same woman, same age, same features.
 2. She speaks ONLY English, lip-synced exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices.
 3. Relit into the room: she must look physically present in @image2, never a cut-out pasted from a white background.
-4. PROP RULE: one plain face-down tarot deck rests on the velvet in front of her from the very first frame. Near the start she lifts it; exactly ONE card slips out and lands face-up on the velvet near the front edge of the table, then lies completely still for the rest of the clip. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
+4. PROP RULE: one face-down tarot deck (backs exactly as @image4) rests on the velvet in front of her from the very first frame. Near the start she lifts it; exactly ONE card slips out and lands face-up on the velvet near the front edge of the table, then lies completely still for the rest of the clip. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
 5. Casual phone video, never a commercial. Eyes open except natural blinks.
 
 === REFERENCE KEY (attach in this order) ===
-@image3 = the tarot card for this clip (real 1909 Rider–Waite–Smith artwork): this exact card face is the card that falls out of the deck and lands face-up; reproduce its artwork faithfully, same colours and composition, no invented text.
 @image1 = character sheet: identity reference ONLY (face, hair, outfit), NEVER its lighting.
 @image2 = location still: scene reference only, generic, no brands, no readable text. She sits in the green velvet wingback chair behind the oxblood velvet table.
+@image3 = the tarot card for this clip (real 1909 Rider–Waite–Smith artwork): this exact card face is the card that falls out of the deck and lands face-up; reproduce its artwork faithfully, same colours and composition, no invented text.
+@image4 = the card back (real 1909 Rider–Waite–Smith "Roses and Lilies" design): every face-down card in the deck shows this back; the jumper card shows this back while falling, then lands face-up as @image3. Keep the pattern faithful, no invented text or logos.
 @audio1 = pre-generated voice-over: this audio file is the ONLY spoken content; use it exactly as recorded. Delivery: dry, low, unhurried; the transit named flatly, the instruction warm but firm, the last fragment dry.
 
 CHARACTER (verbatim): genuinely mature 58-year-old Southern European woman with warm olive skin, clearly reads LATE FIFTIES — NOT thirty, NOT forty. High cheekbones, long elegant straight nose, defined jaw, dark brown heavy-lidded eyes, fine crow's feet and soft lines around the mouth. Glossy jet-black blunt chin-length bob. (signature anchor — a small dark mole high on her right cheekbone; second anchor — three thin gold rings on her right hand, one each on her index, middle and ring fingers.) SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip.
