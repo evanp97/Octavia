@@ -11,14 +11,14 @@ Scripts: `scripts/08-this-week-transits-0928-talking.md`. Same references and se
 - "Go on, darling." a small encouraging nod; the left eyebrow slowly rises.
 
 **Clip 2 — Mercury in Scorpio** (card that lands: The Magician)
-- "This one jumped." eyes on the fallen card, a flicker of amusement.
+- "Look who fell out." eyes on the fallen card, a flicker of amusement.
 - "Mercury hits Scorpio on Wednesday." eyes up to the lens.
 - "You'll get suspicious." a slow knowing look.
 - "Don't check their phone." flat, holding the lens, a tiny shake of the head.
 - "Just ask them, darling." softer; the left eyebrow slowly rises.
 
 **Clip 3 — Cancer moon** (card that lands: The Chariot)
-- "This one jumped." eyes on the fallen card, a flicker of amusement.
+- "Pushy, this one." eyes on the fallen card, dry.
 - "Saturday's moon is in Cancer." eyes up to the lens.
 - "Call your mum back." firm.
 - "Or whoever raised you." a small, genuine softening.

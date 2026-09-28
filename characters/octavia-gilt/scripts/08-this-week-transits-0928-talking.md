@@ -4,18 +4,28 @@ Talking version of the approved Friday calls (`scripts/07-post-today-friday-call
 
 **Cards:** each transit gets its traditional tarot match. In the video the card that jumps out lands face-up on the velvet and stays still; in editing its face is covered with the real 1909 Rider–Waite–Smith image (pin to the four corners; no tracking needed since it doesn't move). The card image isn't fed to Higgsfield: video models redraw card art and garble it.
 
+## The jumper (repeats in every video)
+
+The same ritual opens every transit video, so it becomes her signature: the face-down deck is on the table, she lifts it, one card falls out face-up, and **that's the card for the week**. The logic viewers learn: she doesn't choose the card, the deck does, and it always matches what's happening in the sky (each planet or sign has its traditional card).
+
+- **Repeats (recognisable):** the lift, the fall, the card landing face-up at the front, her glance at it, the eyebrow at the end. Same prompt block every time.
+- **Changes (so it doesn't go stale):** her 2–4 word reaction to the card, the card, the transit, the advice.
+- **On screen, first time a card appears:** a small gold line explaining the link, e.g. "Strength · Leo's card".
+
+Reaction bank (rotate, never twice in a row): "This one jumped." / "Look who fell out." / "Pushy, this one." / "Well. You again." / "Subtle as ever." / "Someone's keen." / "Of course it's you."
+
 ## Clip 1 — Mars in Leo (post Mon/Tue) · card: Strength (Leo's card)
 > This one jumped. Mars is in Leo, so ask for what you want. The date. The window seat. Go on, darling.
 
 - 21 words. On screen: "Mars in Leo" (gold) → "Ask for what you want this week."
 
 ## Clip 2 — Mercury into Scorpio, Wed 30 Sep (post Wed) · card: The Magician (Mercury's card)
-> This one jumped. Mercury hits Scorpio on Wednesday. You'll get suspicious. Don't check their phone. Just ask them, darling.
+> Look who fell out. Mercury hits Scorpio on Wednesday. You'll get suspicious. Don't check their phone. Just ask them, darling.
 
-- 19 words. On screen: "Mercury in Scorpio" (gold) → "Don't check their phone."
+- 20 words. On screen: "Mercury in Scorpio" (gold) → "Don't check their phone."
 
 ## Clip 3 — Last Quarter Moon in Cancer, Sat 3 Oct (post Fri/Sat) · card: The Chariot (Cancer's card)
-> This one jumped. Saturday's moon is in Cancer. Call your mum back. Or whoever raised you. They noticed, darling.
+> Pushy, this one. Saturday's moon is in Cancer. Call your mum back. Or whoever raised you. They noticed, darling.
 
 - 19 words. On screen: "Cancer moon · Sat 3 Oct" (gold) → "Call your mum back."
 
