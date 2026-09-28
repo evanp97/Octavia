@@ -1,25 +1,26 @@
 # Octavia Gilt — this week's transits, 3 talking clips (Seedance 2.5)
 
-Scripts: `scripts/08-this-week-transits-0928-talking.md`. Same references and settings as `08-found-you-001-the-moon-seedance-2-5.md` (character sheet `86ffbab9-…`, reading room `ace83c29-…`, `@audio1` = that clip's Seed Audio line), 9:16, 9 s each. One prompt, three beat blocks: paste the clip's block into "Moment to moment". Shot breakdowns fitted to each measured line before generating. Listen to every clip before approving.
+Scripts: `scripts/08-this-week-transits-0928-talking.md`. Same references and settings as `08-found-you-001-the-moon-seedance-2-5.md` (character sheet `86ffbab9-…`, reading room `ace83c29-…`, `@audio1` = that clip's Seed Audio line), 9:16, **480p, 12 s each**. One prompt, three beat blocks: paste the clip's block into "Moment to moment". Shot breakdowns fitted to each measured line before generating. Listen to every clip before approving.
 
 ## Beat blocks
 
 **Clip 1 — Mars in Leo**
-- "Mars is in Leo." eyes down to the bare velvet, as if reading the card there.
-- "Ask for what you want this week, darling." eyes up to the lens, firm, a small nod on "darling".
-- "The date, the window seat, the last slice." counting them off with her eyes, dry; on "last slice" the left eyebrow slowly rises.
+- "Mars is in Leo," eyes down to the bare velvet, as if reading the card there.
+- "so ask for what you want." eyes up to the lens, firm.
+- "The date. The window seat. The last slice." counting them off with small movements of her eyes, dry.
+- "Go on, darling." a small encouraging nod; the left eyebrow slowly rises.
 
 **Clip 2 — Mercury in Scorpio**
-- "Mercury's in Scorpio from Wednesday." eyes down to the velvet.
-- "You'll get suspicious." eyes up, a slow knowing look.
-- "Don't check their phone." flat, holding the lens.
+- "Mercury moves into Scorpio on Wednesday," eyes down to the velvet.
+- "and you'll get suspicious." eyes up, a slow knowing look.
+- "Don't check their phone. Don't read their likes." flat, holding the lens, a tiny shake of the head.
 - "Just ask them." softer; the left eyebrow slowly rises.
 
 **Clip 3 — Cancer moon**
-- "Saturday's moon is in Cancer." eyes down to the velvet.
+- "Saturday's moon is in Cancer, which means family." eyes down to the velvet.
 - "Call your mum back." eyes up, firm.
 - "Or whoever raised you." a small, genuine softening.
-- "They noticed." flat again; the left eyebrow slowly rises.
+- "They noticed you didn't, darling." flat again; the left eyebrow slowly rises.
 
 ## Video prompt
 
@@ -63,7 +64,7 @@ Composition: she sits centred in the green wingback chair, the bare velvet table
 Consistency: face and identity match @image1 100% for the entire take; the mole stays high on her right cheekbone; hair stays entirely jet-black; room matches @image2.
 
 Editing: one continuous take, no cuts.
-Technical: 9:16 vertical, 10 seconds.
+Technical: 9:16 vertical, 12 seconds.
 ON-SCREEN TEXT: none. (Added in post.)
 
 Audio: lip-sync exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices; speaks ONLY English, never Chinese or any other language. Room tone only under the voice: the faint tick of a clock, a soft creak of the chair. No music.
