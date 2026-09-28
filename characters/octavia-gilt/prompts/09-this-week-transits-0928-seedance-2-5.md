@@ -76,7 +76,7 @@ Opening (every clip, before she speaks; the audio starts with about 1.5 s of sil
 - 0.4–1.5s: she picks the deck up in her right hand, only a hand's width above the velvet, tilting it slightly towards the camera as it rises; the bottom card slides loose, tips over in the air with a soft flutter and lands face-up on the velvet just in front of the deck, fully in frame, a hand's length above the bottom edge of frame; it skids a little and settles flat. She glances down at it and sets the deck back where it was. Lips closed.
 Moment to moment: [CLIP BEATS — paste the block for this clip from "Beat blocks" above]
 (Every take: the card that lands is @image3, the deck backs are @image4.)
-(Safety: gaze always engaged in the task, never frozen or glassy; natural blink cadence.)
+(Safety: gaze always engaged in the task, never frozen or glassy; natural blink cadence. After the last word she stays alive in the silence: soft settle, half-smile, breath, blink.)
 
 Physics: a real playing-card-weight fall: the card slides off the bottom of the deck, tips over lengthways with a light flutter, lands flat with a small skid on the velvet and stays still (never stiff, upright or board-like); velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
 
@@ -106,7 +106,7 @@ SHOT BREAKDOWN (audio 13.6 s: silent 0.0–1.5s, speech 1.5–12.3s, silent afte
 2.9–8.0s — "Mars is in Leo, so ask for what you want." eyes rise to the lens, firm.
 8.0–10.7s — "The date. The window seat." counting them off with small movements of her eyes, dry.
 10.7–12.3s — "Go on, darling." a small encouraging nod; the left eyebrow slowly rises.
-12.3–14.0s — silent hold: she keeps her look on the lens, eyebrow still raised, lips closed, a natural blink; no new words.
+12.3–14.0s — after the last word she lets it land: lips close softly, a tiny satisfied half-smile at one corner of the mouth, the eyebrow eases back down slowly, one natural blink, a small breath out through the nose, shoulders settle a fraction into the chair; eyes stay on the lens the whole time. Alive and relaxed, not frozen, not a still image; no new words, no mouth movement, no reaching for the cards.
 ```
 
 **Clip 2 — Mercury in Scorpio** (audio 12.66 s; speech starts 1.55 s)
@@ -119,7 +119,7 @@ SHOT BREAKDOWN (audio 13.9 s: silent 0.0–1.5s, speech 1.5–12.7s, silent afte
 6.1–8.5s — "You'll get suspicious." a slow knowing look.
 8.5–10.5s — "Don't check their phone." flat, holding the lens, a tiny shake of the head.
 10.5–12.7s — "Just ask them, darling." softer; the left eyebrow slowly rises.
-12.7–14.0s — silent hold: she keeps her look on the lens, eyebrow still raised, lips closed, a natural blink; no new words.
+12.7–14.0s — after the last word she lets it land: lips close softly, a tiny satisfied half-smile at one corner of the mouth, the eyebrow eases back down slowly, one natural blink, a small breath out through the nose, shoulders settle a fraction into the chair; eyes stay on the lens the whole time. Alive and relaxed, not frozen, not a still image; no new words, no mouth movement, no reaching for the cards.
 ```
 
 **Clip 3 — Cancer moon** (audio 12.77 s; speech starts 1.55 s)
@@ -132,7 +132,7 @@ SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent afte
 6.5–8.3s — "Call your mum back." firm.
 8.3–10.5s — "Or whoever raised you." a small, genuine softening.
 10.5–12.8s — "They noticed, darling." flat again; the left eyebrow slowly rises.
-12.8–14.0s — silent hold: she keeps her look on the lens, eyebrow still raised, lips closed, a natural blink; no new words.
+12.8–14.0s — after the last word she lets it land: lips close softly, a tiny satisfied half-smile at one corner of the mouth, the eyebrow eases back down slowly, one natural blink, a small breath out through the nose, shoulders settle a fraction into the chair; eyes stay on the lens the whole time. Alive and relaxed, not frozen, not a still image; no new words, no mouth movement, no reaching for the cards.
 ```
 
 ## Generation settings (per clip)
@@ -153,6 +153,7 @@ SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent afte
 - Face, mole, rings (three on her right hand), outfit, pendant and room match the refs.
 
 **Take 1 review (user, 28 Sep):** ends too abruptly after the last word, and the card fall looks unnatural. Frame check: the card drops straight down standing upright like a board from a deck held high, then appears already face-up at the bottom edge. Fixes for take 2 and every jumper from now on:
+- User note on the retake: the extra second must look natural once she stops talking (a living, relaxed beat, not a freeze).
 - Voice gets 1.2 s of silence at the end (`*-padded-tail.mp3`, free), video is 14 s, and the breakdown ends with a ≥1 s silent hold. Fallback if the model still runs to the end: a 1 s freeze in edit (take 1 has one: `videos/09-clip1-mars-leo-strength-480p-hold.mp4`).
 - New jumper wording (low lift, deck tilted to camera, bottom card slides off, tips over with a flutter, lands face-up just in front of the deck with a small skid, fully in frame; never upright, never popping in).
 - End-silence voice uploads (confirmed): clip 1 `f6010e42-d676-44bf-b9af-2413ad34220e`, clip 2 `98a99a2d-321c-4eef-aba8-60fba947f94c`, clip 3 `0916d126-b2ba-4804-9730-e81d39aa12e2`. Cost check: 42 credits per 14 s clip at 480p.
