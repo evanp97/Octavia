@@ -143,3 +143,11 @@ SHOT BREAKDOWN (audio runs 0.0–12.8s; silent 0.0–1.5s):
 3. the clip's card (@image3): Strength `ed064114-…`, Magician `9db51f57-…`, Chariot `c391e41d-…`
 4. `4ad23357-3f30-4c20-9129-885c58f9d4a9` card back (@image4)
 5. the clip's padded voice (@audio1, role `audio_references`)
+
+## Results
+
+**Clip 1 — Mars in Leo**, job `12f1feed-6ac2-4d3a-9a12-a2e8ca084331`, 39 credits, 13.04 s → `videos/09-clip1-mars-leo-strength-480p.mp4`
+- Jumper works: she lifts the deck (backs follow @image4, bluish), exactly one card drops ~1.6–2.4 s and lands face-up as Strength (woman and red lion, yellow ground, recognisable). Deck stays one deck; no extra cards.
+- The card lands at the very bottom edge of frame (lower part cropped); the label under the art is garbled. Fix in edit: pin the real `cards/RWS_Tarot_08_Strength.jpg` over it (it doesn't move after landing).
+- Seedance shifted the voice ~0.8 s later: speech runs ~2.2–12.9 s, so no silent hold at the end. All words present by energy match; listen-check needed.
+- Face, mole, rings (three on her right hand), outfit, pendant and room match the refs.
