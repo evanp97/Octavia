@@ -37,6 +37,8 @@ IMAGE QUALITY: clean modern flagship phone photo, sharp, no film grain, no cinem
 
 Check before using: mouth closed, mole on her right cheekbone (image-left), three rings on her right hand, hair all black, face sharp. If the mole comes out on the wrong side, mirror the image (it worked for the face anchor). Save as `refs/start-frame-9x16.png`.
 
+**Run 1:** job `429746c3-e81d-4fb7-9db8-2f52c2a9376c`, Nano Banana Pro, 2k, 1536×2752. Not yet checked against the list above, and not yet saved into `refs/` (download it from Higgsfield).
+
 ## Step 1 — Kling: AI Avatar 2.0 (kling.ai)
 
 Why this mode: Avatar 2.0 lip-syncs a photo to **your uploaded audio file**. Kling 3.0 Omni can also take audio, but it uses the clip as a voice reference and speaks new lines itself; that tests something different.
