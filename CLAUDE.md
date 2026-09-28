@@ -27,6 +27,7 @@ This repo holds AI influencer characters: their fixed identity, prompts, scripts
 - Generation prompts are always in English.
 - Save every finished prompt, script or product into that character's folder, numbered, rather than leaving it only in chat.
 - Before generating anything that spends credits, show the prompt and the cost estimate and wait for a go-ahead.
+- **Pre-flight before every paid generation (credits are finite):** gather every input the piece needs first (reference images, card images, voice line, locked refs, prompt with timings) and check the list is complete. Never start a paid generation, including a cheap voice line, while any input is missing. Tick the checklist in the prompt file before asking for the go-ahead.
 - Every character is disclosed as AI (bio + platform AI creator setting). Keep content within the skills' safety rules: no medical, financial or guaranteed-outcome claims.
 - Don't commit account logins, API keys, sales data or personal info.
 

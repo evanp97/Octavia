@@ -1,5 +1,15 @@
 # Octavia Gilt — this week's transits, 3 talking clips (Seedance 2.5)
 
+## Pre-flight checklist (all must be ticked before any paid generation)
+
+- [x] Character sheet ref: Higgsfield job `86ffbab9-dee6-4efd-b0f6-02623af295cd`
+- [x] Reading room ref: job `ace83c29-63c9-4da9-99f9-948f9f9dec61`
+- [ ] Card images saved in `cards/` and uploaded to Higgsfield (media ids noted here): Strength `RWS_Tarot_08_Strength.jpg`, The Magician `RWS_Tarot_01_Magician.jpg`, The Chariot `RWS_Tarot_07_Chariot.jpg` (Wikimedia Commons, public domain)
+- [x] Script lines final (`scripts/08-this-week-transits-0928-talking.md`)
+- [ ] Voice lines generated, padded with ~1.5 s lead silence, measured ≤ 12 s, uploaded
+- [ ] Shot breakdown fitted to the measured audio
+- [ ] Cost shown and go-ahead given
+
 Scripts: `scripts/08-this-week-transits-0928-talking.md`. Same references and settings as `08-found-you-001-the-moon-seedance-2-5.md` (character sheet `86ffbab9-…`, reading room `ace83c29-…`, `@audio1` = that clip's Seed Audio line), 9:16, **480p, 12 s each**. One prompt, three beat blocks: paste the clip's block into "Moment to moment". Shot breakdowns fitted to each measured line before generating. Listen to every clip before approving.
 
 ## Beat blocks
@@ -35,6 +45,7 @@ TOP PRIORITY (read first):
 5. Casual phone video, never a commercial. Eyes open except natural blinks.
 
 === REFERENCE KEY (attach in this order) ===
+@image3 = the tarot card for this clip (real 1909 Rider–Waite–Smith artwork): this exact card face is the card that falls out of the deck and lands face-up; reproduce its artwork faithfully, same colours and composition, no invented text.
 @image1 = character sheet: identity reference ONLY (face, hair, outfit), NEVER its lighting.
 @image2 = location still: scene reference only, generic, no brands, no readable text. She sits in the green velvet wingback chair behind the oxblood velvet table.
 @audio1 = pre-generated voice-over: this audio file is the ONLY spoken content; use it exactly as recorded. Delivery: dry, low, unhurried; the transit named flatly, the instruction warm but firm, the last fragment dry.
