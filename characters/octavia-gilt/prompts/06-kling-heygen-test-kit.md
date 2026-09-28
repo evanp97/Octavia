@@ -62,6 +62,9 @@ A dry, unimpressed woman in her late fifties speaking to a phone camera propped 
 6. If it offers its own recommended "performance options", run the prompt above first; try one of theirs only as a second take.
 7. Download → save as `videos/07-test-kling-avatar2.mp4`. Note mode, credits and resolution.
 
+
+**Kling MCP check (2026-09-28):** connector `https://kling.ai/mcp` connected and authorised (MCP 1.3.3, account on the free NORMAL tier, 0 credits). It exposes text/image-to-image, text/image-to-video (Kling 2.5, 2.6, o1, 3.0, 3.0 Omni, 3.0 Turbo), motion control and Elements, all at 720p on this tier. **No AI Avatar / lip-sync tool and no audio input**: the video models only generate their own audio. So this Step 1 test (Avatar 2.0 with our uploaded mp3) has to be run on the kling.ai website, not through the connector.
+
 ## Step 2 — HeyGen: Avatar IV / Photo to Video (heygen.com)
 
 Needs a paid plan: Avatar IV isn't on the free plan (Creator is about $29/month). A 9-second clip uses only a small share of the monthly credits.
