@@ -26,6 +26,20 @@ The card of illusion, doubling as her AI disclosure. Most shareable.
 **D — Page of Cups** (18 words)
 > If this found you, you've been scrolling for hours. Sit up. Page of Cups. If he texts, wait.
 
+## Chosen first: C, seasonal version — Found you #001, The Moon (Venus retrograde)
+
+Made seasonal for Venus retrograde (3 Oct – 13 Nov 2026, starting in Libra season): The Moon is the card of fog and wishful thinking, and Venus retrograde is when exes come back. Post on or after Sat 3 Oct.
+
+> If this found you, you've been scrolling for hours. Sit up. The Moon. Venus retrograde. Don't text your ex.
+
+- 18 words, no ellipses (≈ 9 s; measured before the video runs).
+- **On-screen hook:** "If this video found you, it's because you've been scrolling for three hours."
+- **Card caption:** "THE MOON" (gold), then "Venus retrograde · 3 Oct – 13 Nov" small underneath.
+- **Card insert:** 1909 Rider–Waite–Smith The Moon on the velvet from "The Moon".
+- **Post caption:** "Found you. Venus retrograde edition. Entertainment only. AI creator."
+- The "Including me" AI wink is dropped for time; the disclosure stays in the bio, post caption and platform label.
+- Video prompt: `prompts/08-found-you-001-the-moon-seedance-2-5.md`.
+
 ## Series rules
 
 - Same first two sentences every time, so it becomes recognisable; only the card and the verdict change.
