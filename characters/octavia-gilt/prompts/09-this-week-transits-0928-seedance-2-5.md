@@ -4,23 +4,25 @@ Scripts: `scripts/08-this-week-transits-0928-talking.md`. Same references and se
 
 ## Beat blocks
 
-**Clip 1 — Mars in Leo**
-- "Mars is in Leo," eyes down to the bare velvet, as if reading the card there.
-- "so ask for what you want." eyes up to the lens, firm.
-- "The date. The window seat. The last slice." counting them off with small movements of her eyes, dry.
+**Clip 1 — Mars in Leo** (card that lands: Strength)
+- "This one jumped." eyes on the fallen card, a flicker of amusement.
+- "Mars is in Leo, so ask for what you want." eyes up to the lens, firm.
+- "The date. The window seat." counting them off with small movements of her eyes, dry.
 - "Go on, darling." a small encouraging nod; the left eyebrow slowly rises.
 
-**Clip 2 — Mercury in Scorpio**
-- "Mercury moves into Scorpio on Wednesday," eyes down to the velvet.
-- "and you'll get suspicious." eyes up, a slow knowing look.
-- "Don't check their phone. Don't read their likes." flat, holding the lens, a tiny shake of the head.
-- "Just ask them." softer; the left eyebrow slowly rises.
+**Clip 2 — Mercury in Scorpio** (card that lands: The Magician)
+- "This one jumped." eyes on the fallen card, a flicker of amusement.
+- "Mercury hits Scorpio on Wednesday." eyes up to the lens.
+- "You'll get suspicious." a slow knowing look.
+- "Don't check their phone." flat, holding the lens, a tiny shake of the head.
+- "Just ask them, darling." softer; the left eyebrow slowly rises.
 
-**Clip 3 — Cancer moon**
-- "Saturday's moon is in Cancer, which means family." eyes down to the velvet.
-- "Call your mum back." eyes up, firm.
+**Clip 3 — Cancer moon** (card that lands: The Chariot)
+- "This one jumped." eyes on the fallen card, a flicker of amusement.
+- "Saturday's moon is in Cancer." eyes up to the lens.
+- "Call your mum back." firm.
 - "Or whoever raised you." a small, genuine softening.
-- "They noticed you didn't, darling." flat again; the left eyebrow slowly rises.
+- "They noticed, darling." flat again; the left eyebrow slowly rises.
 
 ## Video prompt
 
@@ -29,7 +31,7 @@ TOP PRIORITY (read first):
 1. Face and identity match @image1 100% for the entire take: same woman, same age, same features.
 2. She speaks ONLY English, lip-synced exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices.
 3. Relit into the room: she must look physically present in @image2, never a cut-out pasted from a white background.
-4. Her hands stay EMPTY, resting at the sides of the table; the centre of the velvet in front of her stays bare (a card is added there in post). No cards, no phone, no props on the table.
+4. PROP RULE: one plain face-down tarot deck rests on the velvet in front of her from the very first frame. Near the start she lifts it; exactly ONE card slips out and lands face-up on the velvet near the front edge of the table, then lies completely still for the rest of the clip. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
 5. Casual phone video, never a commercial. Eyes open except natural blinks.
 
 === REFERENCE KEY (attach in this order) ===
@@ -46,7 +48,7 @@ IMAGE QUALITY: clean modern flagship phone video: clean, sharp, no noise, no haz
 
 Style: authentic phone video she recorded herself for social media; UGC, never produced.
 
-Camera movement: filmed on a phone leaning against a stack of old books at the near edge of the table (the phone itself is never visible), facing her at seated eye level, medium close-up from mid-chest up, a little headroom, a strip of bare velvet table at the bottom of frame. Opens with one soft settle-wobble, then locked with a slight casual tilt, subtle sensor breathing, one autofocus breath. No zoom, no cuts, no camera moves.
+Camera movement: filmed on a phone leaning against a stack of old books at the near edge of the table (the phone itself is never visible), facing her at seated eye level, medium close-up from mid-chest up, a little headroom, a strip of velvet table at the bottom of frame with the deck and, once it falls, the face-up card clearly visible. Opens with one soft settle-wobble, then locked with a slight casual tilt, subtle sensor breathing, one autofocus breath. No zoom, no cuts, no camera moves.
 
 ACTING TASK — OCTAVIA (fully invested; the work reads through the eyes and the stillness):
 SCENE DIRECTION (unspoken): she's giving the viewer one practical note for the week, the way she'd tell a client what a piece is really worth.
@@ -54,12 +56,15 @@ MOTIVE: she's watched people waste a whole week waiting for permission.
 GOAL: the viewer does the one thing she says.
 OBSTACLE: they want a prophecy; she's giving them a chore.
 TACTIC: she names the transit like a lot number, then says the instruction straight to the lens and checks it landed.
+Opening (every clip, before she speaks; the audio starts with about 1.5 s of silence):
+- 0.0–0.4s: one soft settle-wobble; the face-down deck rests on the velvet in front of her, her hands resting either side of it, lips closed.
+- 0.4–1.5s: she lifts the deck with her right hand, unhurried; one card slips from the bottom, flips once and lands face-up on the velvet near the front edge of the table, lower centre of frame; she sets the deck down beside it. Lips closed.
 Moment to moment: [CLIP BEATS — paste the block for this clip from "Beat blocks" above]
 (Safety: gaze always engaged in the task, never frozen or glassy; natural blink cadence.)
 
-Physics: velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
+Physics: the card falls with real weight, one flip, lands flat and stays still; velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
 
-Composition: she sits centred in the green wingback chair, the bare velvet table edge across the bottom of frame, the lamp glowing at frame-left, the dark still-life painting behind her, calm dark upper third (captions go there). Nothing else in the room changes.
+Composition: she sits centred in the green wingback chair, the velvet table edge across the bottom of frame with the deck and the fallen card on it, the lamp glowing at frame-left, the dark still-life painting behind her, calm dark upper third (captions go there). Nothing else in the room changes.
 
 Consistency: face and identity match @image1 100% for the entire take; the mole stays high on her right cheekbone; hair stays entirely jet-black; room matches @image2.
 

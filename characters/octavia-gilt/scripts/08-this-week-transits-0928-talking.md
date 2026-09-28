@@ -1,23 +1,23 @@
 # This week's sky, read aloud (week of 28 Sep 2026) — 3 talking clips
 
-Talking version of the approved Friday calls (`scripts/07-post-today-friday-calls-0928.md`): Octavia says each call to camera, with a line more of explanation. One clip per transit, so three posts (Mon, Wed, Fri) instead of one. Approved 04 pipeline; video prompt: `prompts/09-this-week-transits-0928-seedance-2-5.md`. Voice: Seed Audio, Vera, pitch −2, speed −10. **12 s clips, 480p** (approved 28 Sep). Each line 21 words, no ellipses (≈ 10.5–11.5 s at Vera's pace, leaving about 1 s of silent hold; measured before each video).
+Talking version of the approved Friday calls (`scripts/07-post-today-friday-calls-0928.md`): Octavia says each call to camera, with a line more of explanation. One clip per transit, so three posts (Mon, Wed, Fri) instead of one. Approved 04 pipeline; video prompt: `prompts/09-this-week-transits-0928-seedance-2-5.md`. Voice: Seed Audio, Vera, pitch −2, speed −10. **12 s clips, 480p** (approved 28 Sep). Each line 19–21 words, no ellipses. **Jumper opening:** she lifts the face-down deck and one card falls out face-up; she says "This one jumped" once it lands. The voice file gets about 1.5 s of silence added at the start (free, locally) so the card can fall before she speaks; total ≈ 1.5 s + 10–11 s of speech ≤ 12 s (measured before each video; trimmed if over).
 
-**Cards:** each transit gets its traditional tarot match, added in edit as the real 1909 Rider–Waite–Smith image (public domain) on the velvet when she names the transit. Not fed to Higgsfield: video models redraw card art and garble it, and the profile keeps her hands empty in generated video.
+**Cards:** each transit gets its traditional tarot match. In the video the card that jumps out lands face-up on the velvet and stays still; in editing its face is covered with the real 1909 Rider–Waite–Smith image (pin to the four corners; no tracking needed since it doesn't move). The card image isn't fed to Higgsfield: video models redraw card art and garble it.
 
 ## Clip 1 — Mars in Leo (post Mon/Tue) · card: Strength (Leo's card)
-> Mars is in Leo, so ask for what you want. The date. The window seat. The last slice. Go on, darling.
+> This one jumped. Mars is in Leo, so ask for what you want. The date. The window seat. Go on, darling.
 
 - 21 words. On screen: "Mars in Leo" (gold) → "Ask for what you want this week."
 
 ## Clip 2 — Mercury into Scorpio, Wed 30 Sep (post Wed) · card: The Magician (Mercury's card)
-> Mercury moves into Scorpio on Wednesday, and you'll get suspicious. Don't check their phone. Don't read their likes. Just ask them.
+> This one jumped. Mercury hits Scorpio on Wednesday. You'll get suspicious. Don't check their phone. Just ask them, darling.
 
-- 21 words. On screen: "Mercury in Scorpio" (gold) → "Don't check their phone."
+- 19 words. On screen: "Mercury in Scorpio" (gold) → "Don't check their phone."
 
 ## Clip 3 — Last Quarter Moon in Cancer, Sat 3 Oct (post Fri/Sat) · card: The Chariot (Cancer's card)
-> Saturday's moon is in Cancer, which means family. Call your mum back. Or whoever raised you. They noticed you didn't, darling.
+> This one jumped. Saturday's moon is in Cancer. Call your mum back. Or whoever raised you. They noticed, darling.
 
-- 21 words. On screen: "Cancer moon · Sat 3 Oct" (gold) → "Call your mum back."
+- 19 words. On screen: "Cancer moon · Sat 3 Oct" (gold) → "Call your mum back."
 
 ## Post caption (each clip; swap the first line)
 

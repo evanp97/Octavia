@@ -32,7 +32,7 @@ Long tailored oxblood velvet blazer with plain gold buttons, black fine-knit tur
 
 ## Production rules
 
-- Her hands stay empty in generated video. Tarot cards are added in editing as real images (public-domain 1909 Rider–Waite–Smith artwork only, never modern copyrighted decks).
+- In generated video her hands stay empty, except for the "jumper" move (since 28 Sep 2026): she lifts a face-down deck from the table and one card slips out and lands face-up on the velvet. No shuffling or fine card handling. Every visible card face is replaced in editing with the real image (public-domain 1909 Rider–Waite–Smith artwork only, never modern copyrighted decks).
 - Image quality look: **clean modern flagship** phone video.
 - No personal paid readings. Products are reflection tools (journals, spreads, workbooks), framed as entertainment and self-reflection.
 - AI disclosure in the bio and via the platform's AI creator setting on every account.
