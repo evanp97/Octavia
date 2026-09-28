@@ -7,7 +7,7 @@ Same line, same face, same room in every tool, so the only variable is the tool.
 | # | File | Used for |
 |---|---|---|
 | 1 | `voice/04-test-line.mp3` (9.1 s, Vera, pitch −2, speed −10) | The audio to upload in both tools. Upload it; don't use their text-to-speech, or you're testing a different voice. |
-| 2 | `refs/start-frame-9x16.png` (**not made yet**, step 0) | The one photo both tools animate |
+| 2 | `refs/start-frame-9x16.png` (saved, Run 2 output) | The one photo both tools animate |
 | 3 | `refs/character-sheet-LOCKED.png` + `locations/refs/reading-room-LOCKED.png` | Inputs to make #2 |
 | 4 | The two motion prompts below | Pasted into each tool's prompt field |
 | 5 | The scorecard at the bottom | Filled in after watching all three |
@@ -42,6 +42,8 @@ Check before using: mouth closed, mole on her right cheekbone (image-left), thre
 Framing fixed for free by cropping to mid-chest-up 9:16 (788×1401 from the original, scaled to 1080×1920; lamp itself cropped out).
 
 **Run 2 (ring fix on the crop):** Nano Banana Pro edit, media `8ba3b664-7cdd-4294-9df0-9da7f05ea003` (the crop) → job `a50ba704-5176-43ac-bb1e-62e81f1ea850`, 1536×2752, 2 credits. Ring edit **failed**: rings unchanged (one on the right hand, three on the left). Everything else unchanged; native 2k, so sharper than the scaled crop. Both carry a faint dot texture from the original render (invisible at phone size).
+
+**Saved:** the Run 2 output is `refs/start-frame-9x16.png` (1536×2752, job `a50ba704-5176-43ac-bb1e-62e81f1ea850`). Accepted with the rings as they are (they don't affect identity or lip-sync, which this test measures).
 
 ## Step 1 — Kling: AI Avatar 2.0 (kling.ai)
 
