@@ -44,7 +44,7 @@ TOP PRIORITY (read first):
 1. Face and identity match @image1 100% for the entire take: same woman, same age, same features.
 2. She speaks ONLY English, lip-synced exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices.
 3. Relit into the room: she must look physically present in @image2, never a cut-out pasted from a white background.
-4. PROP RULE: one face-down tarot deck (backs exactly as @image4) rests on the velvet in front of her from the very first frame. Near the start she picks it up; exactly ONE card slides out from the bottom, tips over and lands face-up on the velvet just in front of the deck, fully in frame, then lies completely still for the rest of the clip. It never falls standing upright, never drops straight down edge-on, never pops into place. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
+4. PROP RULE: one face-down tarot deck (backs exactly as @image4) rests on the velvet in front of her from the very first frame. Near the start she picks it up; exactly ONE card slides out from the bottom, tips over and lands face-up on the velvet just in front of the deck, fully in frame and upright to the camera (its picture and title read the right way up for the viewer), then lies completely still for the rest of the clip. It never falls standing upright, never drops straight down edge-on, never pops into place. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
 5. Casual phone video, never a commercial. Eyes open except natural blinks.
 
 === REFERENCE KEY (attach in this order) ===
@@ -157,3 +157,9 @@ SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent afte
 - Voice gets 1.2 s of silence at the end (`*-padded-tail.mp3`, free), video is 14 s, and the breakdown ends with a ≥1 s silent hold. Fallback if the model still runs to the end: a 1 s freeze in edit (take 1 has one: `videos/09-clip1-mars-leo-strength-480p-hold.mp4`).
 - New jumper wording (low lift, deck tilted to camera, bottom card slides off, tips over with a flutter, lands face-up just in front of the deck with a small skid, fully in frame; never upright, never popping in).
 - End-silence voice uploads (confirmed): clip 1 `f6010e42-d676-44bf-b9af-2413ad34220e`, clip 2 `98a99a2d-321c-4eef-aba8-60fba947f94c`, clip 3 `0916d126-b2ba-4804-9730-e81d39aa12e2`. Cost check: 42 credits per 14 s clip at 480p.
+
+**Clip 1 — take 2**, job `9da8465b-c1ef-478f-aba0-dcd973470089`, 42 credits, 14.04 s → `videos/09-clip1-mars-leo-strength-480p-take2.mp4`
+- Fall much more natural: low lift, the card slides off the bottom of the deck, flutters and lands face-up fully in frame (~3.7 s), static from 4.0 s.
+- Ending works: ~1.2 s after the last word with lips closed, a half-smile and eyes on the lens.
+- Card landed upside down to the viewer (reads as Strength reversed). Fixed in edit: real upright card warped onto it from 3.85 s → `videos/09-clip1-mars-leo-strength-480p-take2-cardfix.mp4`. For clips 2 and 3 add: "lands upright to the camera: the card's picture and title read the right way up for the viewer".
+- Timing drift: the model waited ~2.3 s before picking up the deck, so speech starts ~4.3 s instead of 1.5 s and runs faster than the voice file (the spoken part is ~1.5 s shorter). Listen-check that every word is there. The opening can be trimmed ~1 s in edit.
