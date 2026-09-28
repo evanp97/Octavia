@@ -7,24 +7,24 @@ Free: reuses `videos/05-zodiac-broll-720p.mp4` (7 s, loops) with captions from `
 - **On-screen hook (every week):** "Save this. Come back Friday and tell me I was wrong."
 - **Kicker (gold):** "THIS WEEK"
 - **Post caption:** "Three calls for the week. Entertainment only. AI creator."
-- Rules: small, everyday, playful; nothing about health, money or guaranteed outcomes. Each call ≤ 48 characters so it fits one line at 28 px (checked in a preview frame).
+- Rules: plain, everyday, relatable (no riddles); playful; nothing about health, money or guaranteed outcomes. Each call ≤ 48 characters so it fits one line at 28 px (checked in a preview frame).
 
 ## Week 1 (Mon 5 Oct)
-1. Someone replies "k." You'll overthink it.
-2. You'll find something you lost. Wrong thing.
-3. A plan gets cancelled. You'll be relieved.
+1. Someone texts "k" and you'll overthink it.
+2. You'll find the thing you lost last month.
+3. A plan gets cancelled and you'll be relieved.
 
 ## Week 2 (Mon 12 Oct)
 1. You'll say "we should do this again." You won't.
-2. A song from 2014 ruins an entire afternoon.
-3. Someone asks advice. Ignores it by Thursday.
+2. An old song will send you straight back to 2014.
+3. Someone asks for advice, then does the opposite.
 
 ## Week 3 (Mon 19 Oct)
-1. Mercury turns Saturday. You'll blame it early.
-2. An old message resurfaces. Leave it on read.
-3. A compliment lands. Just say thanks.
+1. Retrograde starts Saturday. Back up your phone.
+2. An ex likes an old photo. Don't reply.
+3. Someone compliments you. Just say thank you.
 
 ## Week 4 (Mon 26 Oct, Halloween week)
-1. You'll buy a costume. You'll wear half of it.
-2. You'll open the group chat. Then close it.
-3. You'll start a film. You'll finish the snacks.
+1. You'll buy a costume and wear half of it.
+2. You'll open the group chat and close it again.
+3. You'll put a film on and scroll the whole time.

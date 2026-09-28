@@ -10,14 +10,16 @@ Free: reuses `videos/05-zodiac-broll-720p.mp4` (or the second b-roll shot, if ma
 
 ## The eight prompts
 
-1. What do you keep that you'd never pay for today?
-2. Who would you sell first, if you had to? Why haven't you?
-3. What are you still insuring that's already gone?
-4. Write the price you'd accept to stop being angry. It's lower than you think.
-5. Which compliment do you keep polishing? Who gave it to you?
-6. What's in your attic that a stranger would value more than you do?
-7. What have you been calling "vintage" that's just old?
-8. If your week went to auction, which lot would you quietly withdraw?
+Plain-speech pass: questions anyone can answer straight away, no metaphors to decode.
+
+1. What are you holding on to that you wouldn't choose again today?
+2. Who do you keep making time for who doesn't make time for you?
+3. What are you still putting energy into that ended a while ago?
+4. What would it take to stop being angry at them? Be honest.
+5. What's a compliment you still think about? Who said it?
+6. What are you good at that you never give yourself credit for?
+7. What habit do you keep calling "just a phase"?
+8. What would you do this week if nobody was watching?
 
 ## Soft bio CTA (spoken or pinned comment; no product claims)
 

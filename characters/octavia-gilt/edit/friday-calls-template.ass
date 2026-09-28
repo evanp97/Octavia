@@ -15,6 +15,6 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:00.00,0:00:00.00,Hook,,0,0,0,,Week 1. Replace the three Call lines each week. Clip: videos/05-zodiac-broll-720p.mp4 (7.04 s).
 Dialogue: 0,0:00:00.00,0:00:07.04,Hook,,0,0,0,,Save this. Come back Friday\Nand tell me I was wrong.
 Dialogue: 0,0:00:01.60,0:00:07.04,Kicker,,0,0,0,,{\fad(300,0)}THIS WEEK
-Dialogue: 0,0:00:02.20,0:00:07.04,Call,,0,0,165,,{\fad(300,0)}Someone replies "k." You'll overthink it.
-Dialogue: 0,0:00:03.00,0:00:07.04,Call,,0,0,105,,{\fad(300,0)}You'll find something you lost. Wrong thing.
-Dialogue: 0,0:00:03.80,0:00:07.04,Call,,0,0,45,,{\fad(300,0)}A plan gets cancelled. You'll be relieved.
+Dialogue: 0,0:00:02.20,0:00:07.04,Call,,0,0,165,,{\fad(300,0)}Someone texts "k" and you'll overthink it.
+Dialogue: 0,0:00:03.00,0:00:07.04,Call,,0,0,105,,{\fad(300,0)}You'll find the thing you lost last month.
+Dialogue: 0,0:00:03.80,0:00:07.04,Call,,0,0,45,,{\fad(300,0)}A plan gets cancelled and you'll be relieved.
