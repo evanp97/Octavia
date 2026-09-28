@@ -51,7 +51,7 @@ Why this mode: Avatar 2.0 lip-syncs a photo to **your uploaded audio file**. Kli
 
 1. kling.ai → **AI Avatar** (Avatar 2.0).
 2. Image: `refs/start-frame-9x16.png`.
-3. Audio: **upload** `voice/04-test-line.mp3`.
+3. Audio: **upload** `voice/04-test-line.mp3`. On a tight budget (Evan has 66 bonus credits), upload `voice/07-test-line-kling-8s.mp3` instead: the same take with the lead-in silence and 0.25 s of the "week. … Let it" pause trimmed, 8.23 s → billed as 8 s → **64 credits** in Professional.
 4. Mode: **Professional** (8 credits/s → ~72–80 credits for 9–10 s). Standard (4/s, ~36–40) only if credits are tight, and note it on the scorecard.
 5. Prompt (performance field):
 
