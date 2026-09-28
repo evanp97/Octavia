@@ -12,9 +12,9 @@ Style: Call,DejaVu Serif,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,1,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Comment: 0,0:00:00.00,0:00:00.00,Hook,,0,0,0,,Week of 28 Sep. Replace the three Call lines each week. Clip: videos/05-zodiac-broll-720p.mp4 played twice (14.08 s).
-Dialogue: 0,0:00:00.00,0:00:14.08,Hook,,0,0,0,,Save this. Come back Friday\Nand tell me I was wrong.
-Dialogue: 0,0:00:01.60,0:00:14.08,Kicker,,0,0,0,,{\fad(300,0)}THIS WEEK
-Dialogue: 0,0:00:02.20,0:00:14.08,Call,,0,0,165,,{\fad(300,0)}Mars in Leo. Confidence up. Ego, also up.
-Dialogue: 0,0:00:03.00,0:00:14.08,Call,,0,0,105,,{\fad(300,0)}Mercury in Scorpio. You'll read every receipt.
-Dialogue: 0,0:00:03.80,0:00:14.08,Call,,0,0,45,,{\fad(300,0)}Saturday's Cancer moon: you'll cry at an advert.
+Comment: 0,0:00:00.00,0:00:00.00,Hook,,0,0,0,,Week of 28 Sep. Replace the three Call lines each week. Clip: videos/05-zodiac-broll-720p.mp4 played once (7.04 s); the platform loops it.
+Dialogue: 0,0:00:00.00,0:00:07.04,Hook,,0,0,0,,Save this. Come back Friday\Nand tell me I was wrong.
+Dialogue: 0,0:00:00.50,0:00:07.04,Kicker,,0,0,0,,{\fad(300,0)}THIS WEEK
+Dialogue: 0,0:00:00.90,0:00:07.04,Call,,0,0,165,,{\fad(300,0)}Mars in Leo: ask for what you want this week.
+Dialogue: 0,0:00:01.50,0:00:07.04,Call,,0,0,105,,{\fad(300,0)}Mercury in Scorpio: don't check their phone.
+Dialogue: 0,0:00:02.10,0:00:07.04,Call,,0,0,45,,{\fad(300,0)}Saturday's Cancer moon: call your mum back.

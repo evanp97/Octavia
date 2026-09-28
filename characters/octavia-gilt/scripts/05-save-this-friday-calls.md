@@ -40,4 +40,4 @@ Free: reuses `videos/05-zodiac-broll-720p.mp4` (7 s, loops) with captions from `
 - Your screen time report will get personal.
 - You'll open the fridge three times. Nothing.
 
-Rule from 28 Sep: tie every week's calls to that week's real transits (one call per transit), cheeky but plain. Spare transit lines for this week: "Mars in Leo. Flirt loudly. Argue quietly." / "An old argument resurfaces. You were both wrong." (Mercury opposite Chiron).
+Rule from 28 Sep: tie every week's calls to that week's real transits, one call per transit, written as transit + a plain everyday action (e.g. "Mars in Leo: ask for what you want this week."). No riddles. Spare transit lines for this week: "Mars in Leo. Flirt loudly. Argue quietly." / "An old argument resurfaces. You were both wrong." (Mercury opposite Chiron).

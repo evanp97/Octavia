@@ -1,16 +1,16 @@
 # Ready to post: "Save this" Friday calls, week of 28 Sep 2026
 
-Free (no credits): the silent b-roll played twice (14 s) with captions burned in.
+Free (no credits): the silent b-roll played once (7 s, the platform loops it) with captions burned in; the calls appear in the first 2 s so they're readable on the first pass.
 
-- **Video:** `videos/09-friday-calls-week-0928-720p.mp4` (720×1280, 14.08 s, room-tone audio)
+- **Video:** `videos/09-friday-calls-week-0928-720p.mp4` (720×1280, 7.04 s, room-tone audio)
 - **Captions source:** `edit/friday-calls-week-0928.ass` (from `edit/friday-calls-template.ass`, idea #7 in `scripts/05-save-this-friday-calls.md`)
 
 On screen:
 - Save this. Come back Friday and tell me I was wrong.
 - THIS WEEK
-  1. Mars in Leo. Confidence up. Ego, also up.
-  2. Mercury in Scorpio. You'll read every receipt.
-  3. Saturday's Cancer moon: you'll cry at an advert.
+  1. Mars in Leo: ask for what you want this week.
+  2. Mercury in Scorpio: don't check their phone.
+  3. Saturday's Cancer moon: call your mum back.
 
 Sky this week (checked): Mars entered Leo 27 Sep (to 25 Nov); Mercury enters Scorpio Wed 30 Sep; Last Quarter Moon in Cancer Sat 3 Oct; Venus retrograde starts Sat 3 Oct.
 
