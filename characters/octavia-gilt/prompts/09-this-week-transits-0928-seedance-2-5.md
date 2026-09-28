@@ -7,7 +7,9 @@
 - [x] Card images saved in `cards/` and uploaded to Higgsfield (confirmed 28 Sep): Strength `RWS_Tarot_08_Strength.jpg` → `ed064114-e554-4dd9-8442-002dbdd19eb7`, The Magician `RWS_Tarot_01_Magician.jpg` → `9db51f57-2250-4ff9-9052-79960a8557a5`, The Chariot `RWS_Tarot_07_Chariot.jpg` → `c391e41d-b630-42ca-b703-9ce1a0c9d8ba` (Wikimedia Commons, public domain; see `cards/README.md`)
 - [x] Deck back (every clip, @image4): 1909 "Roses and Lilies" back `RWS_Tarot_back_roses_and_lilies.jpg` → `4ad23357-3f30-4c20-9129-885c58f9d4a9`
 - [x] Script lines final (`scripts/08-this-week-transits-0928-talking.md`)
-- [ ] Voice lines generated, padded with ~1.5 s lead silence, measured ≤ 12 s, uploaded
+- [x] Voice lines generated 28 Sep (Seed Audio, Vera, pitch −2, speed −10): clip 1 job `cb7991a3-71cd-4203-a205-4455a2ee4d0d` (raw 13.27 s), clip 2 job `b905ad90-d6cd-4b25-84a8-0fd11a3400ba` (11.52 s), clip 3 job `9fd27939-cab6-422b-9025-809279180658` (12.72 s). Pauses between sentences capped at 0.45 s and 1.5 s lead silence added locally → `voice/09-clip*-padded.mp3`: 12.34 / 12.66 / 12.77 s
+- [ ] Length decision: all three are over 12 s → 13 s video (39 credits each) or speed the voice up ~8%
+- [ ] Padded voice lines uploaded
 - [ ] Shot breakdown fitted to the measured audio
 - [ ] Cost shown and go-ahead given
 
