@@ -82,7 +82,11 @@ Retake prompt (if spending the remaining 32 credits):
 A dry, unimpressed woman in her late fifties talking straight to camera. Unhurried, deadpan, amused. Eyes open and fixed on the lens almost the whole time, heavy-lidded but alert; natural blinks only. A small shrug of one shoulder midway. On the final words her LEFT eyebrow slowly rises, with the faintest amused tension at one corner of her lips. Both hands stay still, resting flat on the velvet table. Nothing else on the table. Camera locked, no zoom, no cuts. Face and features stay identical to the photo throughout.
 ```
 
-## Step 2 — HeyGen: Avatar IV / Photo to Video (heygen.com)
+## Decision (2026-09-28): stay on Higgsfield
+
+Evan's call after watching the Kling take next to the Seedance baseline. Reasons: Seedance builds each scene from the character sheet + location references (no posed start frame needed per scene), it acted the beats (eyes up, shrug, eyebrow), and face, room, voice and video all live in one connected tool. Kling's one clear win: it kept the uploaded voice untouched (0.98 vs 0.30), so keep listening to each Seedance clip. HeyGen test skipped; the Kling retake prompt above was not run.
+
+## Step 2 — HeyGen: Avatar IV / Photo to Video (heygen.com) — not run
 
 Needs a paid plan: Avatar IV isn't on the free plan (Creator is about $29/month). A 9-second clip uses only a small share of the monthly credits.
 

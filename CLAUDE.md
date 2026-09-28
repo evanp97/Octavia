@@ -4,7 +4,7 @@ This repo holds AI influencer characters: their fixed identity, prompts, scripts
 
 ## Generation tool
 
-- **Currently on trial: Higgsfield** (Soul 2.0 / Soul Cinema for images, Seedance for video, its audio tab for voice). We may switch if something better turns up.
+- **Chosen tool: Higgsfield** (decided 2026-09-28 after a head-to-head with Kling Avatar; see `characters/octavia-gilt/prompts/06-kling-heygen-test-kit.md`). Nano Banana Pro for image edits, Seedance 2.5 `omni_reference` for video, Seed Audio for voice. HeyGen was not tested. Revisit only if per-clip cost becomes a problem (then consider lip-syncing new lines onto reused base clips).
 - Keep each `profile.md` **tool-neutral**: plain-language identity, anchors and style that work with any image/video model.
 - Tool-specific prompts go in `prompts/` with the tool and model in the filename or heading (e.g. `01-face-soul-cinema.md`), so they can be rewritten for another tool without touching the character bible.
 - When switching tools, the character's locked face image (once generated) is the reference to carry over, together with the anchors.
