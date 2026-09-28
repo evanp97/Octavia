@@ -2,7 +2,7 @@
 
 Talking version of the approved Friday calls (`scripts/07-post-today-friday-calls-0928.md`): Octavia says each call to camera, with a line more of explanation. One clip per transit, so three posts (Mon, Wed, Fri) instead of one. Approved 04 pipeline; video prompt: `prompts/09-this-week-transits-0928-seedance-2-5.md`. Voice: Seed Audio, Vera, pitch −2, speed −10. **12 s clips, 480p** (approved 28 Sep). Each line 19–21 words, no ellipses. **Jumper opening:** she lifts the face-down deck and one card falls out face-up; she says "This one jumped" once it lands. The voice file gets about 1.5 s of silence added at the start (free, locally) so the card can fall before she speaks; total ≈ 1.5 s + 10–11 s of speech ≤ 12 s (measured before each video; trimmed if over).
 
-**Cards:** each transit gets its traditional tarot match. In the video the card that jumps out lands face-up on the velvet and stays still; in editing its face is covered with the real 1909 Rider–Waite–Smith image (pin to the four corners; no tracking needed since it doesn't move). The card image isn't fed to Higgsfield: video models redraw card art and garble it.
+**Cards:** each transit gets its traditional tarot match. The real 1909 Rider–Waite–Smith image (public domain) is attached to Seedance as `@image3`, so the card that falls out and lands face-up is part of the generated video. If the model garbles the face, the real image is pinned over it in editing (it doesn't move after landing).
 
 ## The jumper (repeats in every video)
 
