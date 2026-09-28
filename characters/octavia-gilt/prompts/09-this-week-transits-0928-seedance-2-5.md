@@ -53,7 +53,7 @@ MOTIVE: she's watched people waste a whole week waiting for permission.
 GOAL: the viewer does the one thing she says.
 OBSTACLE: they want a prophecy; she's giving them a chore.
 TACTIC: she names the transit like a lot number, then says the instruction straight to the lens and checks it landed.
-Moment to moment: [CLIP BEATS — see the three blocks below; paste the one for this clip here]
+Moment to moment: [CLIP BEATS — paste the block for this clip from "Beat blocks" above]
 (Safety: gaze always engaged in the task, never frozen or glassy; natural blink cadence.)
 
 Physics: velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
