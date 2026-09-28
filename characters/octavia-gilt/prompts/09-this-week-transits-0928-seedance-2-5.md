@@ -8,12 +8,12 @@
 - [x] Deck back (every clip, @image4): 1909 "Roses and Lilies" back `RWS_Tarot_back_roses_and_lilies.jpg` → `4ad23357-3f30-4c20-9129-885c58f9d4a9`
 - [x] Script lines final (`scripts/08-this-week-transits-0928-talking.md`)
 - [x] Voice lines generated 28 Sep (Seed Audio, Vera, pitch −2, speed −10): clip 1 job `cb7991a3-71cd-4203-a205-4455a2ee4d0d` (raw 13.27 s), clip 2 job `b905ad90-d6cd-4b25-84a8-0fd11a3400ba` (11.52 s), clip 3 job `9fd27939-cab6-422b-9025-809279180658` (12.72 s). Pauses between sentences capped at 0.45 s and 1.5 s lead silence added locally → `voice/09-clip*-padded.mp3`: 12.34 / 12.66 / 12.77 s
-- [ ] Length decision: all three are over 12 s → 13 s video (39 credits each) or speed the voice up ~8%
-- [ ] Padded voice lines uploaded
-- [ ] Shot breakdown fitted to the measured audio
+- [x] Length decision (user, 28 Sep): **13 s videos**, voice untouched, 39 credits each
+- [x] Padded voice lines uploaded: clip 1 `315974ce-22a6-41ad-bb18-846b963de5c8`, clip 2 `dd2a7466-2dfd-4cd1-8872-f1c4e0a5dc14`, clip 3 `e3bf26be-0254-4c56-9186-534d27e48c19`
+- [x] Shot breakdowns fitted to the measured audio (below)
 - [ ] Cost shown and go-ahead given
 
-Scripts: `scripts/08-this-week-transits-0928-talking.md`. Same references and settings as `08-found-you-001-the-moon-seedance-2-5.md` (character sheet `86ffbab9-…`, reading room `ace83c29-…`, `@audio1` = that clip's Seed Audio line), 9:16, **480p, 12 s each**. One prompt, three beat blocks: paste the clip's block into "Moment to moment". Shot breakdowns fitted to each measured line before generating. Listen to every clip before approving.
+Scripts: `scripts/08-this-week-transits-0928-talking.md`. Same references and settings as `08-found-you-001-the-moon-seedance-2-5.md` (character sheet `86ffbab9-…`, reading room `ace83c29-…`, `@audio1` = that clip's Seed Audio line), 9:16, **480p, 13 s each**. One prompt, three beat blocks: paste the clip's block into "Moment to moment". Shot breakdowns fitted to each measured line before generating. Listen to every clip before approving.
 
 ## Beat blocks
 
@@ -75,6 +75,7 @@ Opening (every clip, before she speaks; the audio starts with about 1.5 s of sil
 - 0.0–0.4s: one soft settle-wobble; the face-down deck rests on the velvet in front of her, her hands resting either side of it, lips closed.
 - 0.4–1.5s: she lifts the deck with her right hand, unhurried; one card slips from the bottom, flips once and lands face-up on the velvet near the front edge of the table, lower centre of frame; she sets the deck down beside it. Lips closed.
 Moment to moment: [CLIP BEATS — paste the block for this clip from "Beat blocks" above]
+(Every take: the card that lands is @image3, the deck backs are @image4.)
 (Safety: gaze always engaged in the task, never frozen or glassy; natural blink cadence.)
 
 Physics: the card falls with real weight, one flip, lands flat and stays still; velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
@@ -84,12 +85,61 @@ Composition: she sits centred in the green wingback chair, the velvet table edge
 Consistency: face and identity match @image1 100% for the entire take; the mole stays high on her right cheekbone; hair stays entirely jet-black; room matches @image2.
 
 Editing: one continuous take, no cuts.
-Technical: 9:16 vertical, 12 seconds.
+Technical: 9:16 vertical, 13 seconds.
 ON-SCREEN TEXT: none. (Added in post.)
 
 Audio: lip-sync exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices; speaks ONLY English, never Chinese or any other language. Room tone only under the voice: the faint tick of a clock, a soft creak of the chair. No music.
 
 Mood & tempo: dry, warm underneath, unhurried.
 
-SHOT BREAKDOWN: (fitted to the measured audio before generating)
+SHOT BREAKDOWN: [paste this clip's fitted breakdown from below]
 ```
+
+## Fitted shot breakdowns (measured from the padded audio)
+
+**Clip 1 — Mars in Leo** (audio 12.34 s; speech starts 1.55 s)
+```
+SHOT BREAKDOWN (audio runs 0.0–12.3s; silent 0.0–1.5s):
+0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
+0.4–1.5s — she lifts the deck with her right hand; one card slips from the bottom, flips once and lands face-up (Strength, @image3) near the front edge; she sets the deck down. Lips closed.
+1.5–2.9s — "This one jumped." eyes on the fallen card, a flicker of amusement.
+2.9–8.0s — "Mars is in Leo, so ask for what you want." eyes rise to the lens, firm.
+8.0–10.7s — "The date. The window seat." counting them off with small movements of her eyes, dry.
+10.7–12.3s — "Go on, darling." a small encouraging nod; the left eyebrow slowly rises.
+12.3–13.0s — silent hold on her look into the lens, lips still.
+```
+
+**Clip 2 — Mercury in Scorpio** (audio 12.66 s; speech starts 1.55 s)
+```
+SHOT BREAKDOWN (audio runs 0.0–12.7s; silent 0.0–1.5s):
+0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
+0.4–1.5s — she lifts the deck with her right hand; one card slips from the bottom, flips once and lands face-up (The Magician, @image3) near the front edge; she sets the deck down. Lips closed.
+1.5–2.9s — "Look who fell out." eyes on the fallen card, a flicker of amusement.
+2.9–6.1s — "Mercury hits Scorpio on Wednesday." eyes rise to the lens.
+6.1–8.5s — "You'll get suspicious." a slow knowing look.
+8.5–10.5s — "Don't check their phone." flat, holding the lens, a tiny shake of the head.
+10.5–12.7s — "Just ask them, darling." softer; the left eyebrow slowly rises.
+12.7–13.0s — silent hold, lips still.
+```
+
+**Clip 3 — Cancer moon** (audio 12.77 s; speech starts 1.55 s)
+```
+SHOT BREAKDOWN (audio runs 0.0–12.8s; silent 0.0–1.5s):
+0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
+0.4–1.5s — she lifts the deck with her right hand; one card slips from the bottom, flips once and lands face-up (The Chariot, @image3) near the front edge; she sets the deck down. Lips closed.
+1.5–3.2s — "Pushy, this one." eyes on the fallen card, dry.
+3.2–6.5s — "Saturday's moon is in Cancer." eyes rise to the lens.
+6.5–8.3s — "Call your mum back." firm.
+8.3–10.5s — "Or whoever raised you." a small, genuine softening.
+10.5–12.8s — "They noticed, darling." flat again; the left eyebrow slowly rises.
+12.8–13.0s — silent hold, lips still.
+```
+
+## Generation settings (per clip)
+
+`seedance_2_5`, mode `omni_reference`, 480p, 9:16, 13 s, folder `0dff0bab-e9eb-46e4-a9c0-7234b7ca6637`. Medias in order (all role `image_references` except the audio):
+1. `86ffbab9-dee6-4efd-b0f6-02623af295cd` character sheet (@image1)
+2. `ace83c29-63c9-4da9-99f9-948f9f9dec61` reading room (@image2)
+3. the clip's card (@image3): Strength `ed064114-…`, Magician `9db51f57-…`, Chariot `c391e41d-…`
+4. `4ad23357-3f30-4c20-9129-885c58f9d4a9` card back (@image4)
+5. the clip's padded voice (@audio1, role `audio_references`)
