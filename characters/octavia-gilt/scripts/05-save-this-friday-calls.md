@@ -28,3 +28,14 @@ Free: reuses `videos/05-zodiac-broll-720p.mp4` (7 s, loops) with captions from `
 1. You'll buy a costume and wear half of it.
 2. You'll open the group chat and close it again.
 3. You'll put a film on and scroll the whole time.
+
+## Spare calls (cheekier bank, all ≤ 48 characters)
+
+- Your ex will post a gym selfie. Don't look.
+- Someone's "on my way" means they're not dressed.
+- You'll reply "haha" without laughing. Twice.
+- You'll check who viewed your story. Twice.
+- You'll win an argument in the shower.
+- Someone will "circle back." They won't.
+- Your screen time report will get personal.
+- You'll open the fridge three times. Nothing.
