@@ -52,3 +52,58 @@ Time of day: try one morning post (7–9 am, when people check their horoscope) 
 ## Safety (house rules)
 
 No health, money or guaranteed-outcome claims; "Entertainment only" stays in every caption; tarot and transits are framed as fun advice, never predictions of fact.
+
+## YouTube Shorts: titles and descriptions
+
+Title = the on-screen hook plus two hashtags (≤100 characters). The description's first line shows under the Short, so it carries the search words (transit + card + "tarot"/"horoscope"). Hashtags go at the end; YouTube shows up to three of them above the title.
+
+**Clip 1**
+- Title: `Mars is in Leo this week. Here's your one job. #tarot #astrology`
+- Description:
+```
+Mars in Leo tarot reading: Strength jumped out of the deck. Ask for what you want this week — the date, the window seat.
+
+Mars moved into Leo on 27 September. Strength is Leo's card in the tarot. Save this and come back Friday to tell me I was wrong.
+
+New card every week. Octavia is an AI-generated character. Entertainment and self-reflection only; not a prediction of fact.
+
+#marsinleo #tarot #horoscope
+```
+
+**Clip 2**
+- Title: `Mercury hits Scorpio Wednesday. Don't do this. #tarot #astrology`
+- Description:
+```
+Mercury in Scorpio tarot reading: The Magician fell out. You'll get suspicious this week. Don't check their phone; just ask them.
+
+Mercury enters Scorpio on Wednesday 30 September. The Magician is Mercury's card in the tarot. Save this and come back Friday to tell me I was wrong.
+
+New card every week. Octavia is an AI-generated character. Entertainment and self-reflection only; not a prediction of fact.
+
+#mercuryinscorpio #tarot #horoscope
+```
+
+**Clip 3**
+- Title: `The moon's in Cancer Saturday. Call this person. #tarot #astrology`
+- Description:
+```
+Cancer moon tarot reading: The Chariot pushed its way out. Call your mum back this weekend. Or whoever raised you. They noticed.
+
+Saturday 3 October brings a last quarter moon in Cancer. The Chariot is Cancer's card in the tarot. Save this and come back Friday to tell me I was wrong.
+
+New card every week. Octavia is an AI-generated character. Entertainment and self-reflection only; not a prediction of fact.
+
+#cancermoon #tarot #horoscope
+```
+
+**Template for future Shorts**
+```
+[Transit] tarot reading: [Card] [jumped / fell out / pushed its way out]. [The advice in one plain line.]
+
+[Date and what's happening in the sky]. [Card] is [sign/planet]'s card in the tarot. Save this and come back Friday to tell me I was wrong.
+
+New card every week. Octavia is an AI-generated character. Entertainment and self-reflection only; not a prediction of fact.
+
+#[transit] #tarot #horoscope
+```
+Settings on every Short: Audience "not made for kids" · Altered or synthetic content: Yes · comments on · add to a playlist "This week's sky".
