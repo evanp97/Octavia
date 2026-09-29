@@ -4,7 +4,7 @@ Upload files (1080×1920, captions burned in): `videos/upload/09-clip1-mars-leo-
 
 ## On-screen text (burned in)
 
-| Clip | Hook (frame 1 to end, top) | Gold card line (fades in as the card lands) |
+| Clip | Hook (frame 1 to end, lower-middle over her blazer; TikTok safe zone, see `edit/README-safe-zones.md`) | Gold card line (fades in as the card lands) |
 |---|---|---|
 | 1 | Mars is in Leo this week. / Here's your one job. | STRENGTH · LEO'S CARD |
 | 2 | Mercury hits Scorpio Wednesday. / Don't do this. | THE MAGICIAN · MERCURY'S CARD |
