@@ -205,3 +205,5 @@ Prompt changes from the text-only version: reference key renumbered as above, pl
 - 1 ✓ · 2 ✓ The Chariot lands the right way up, "THE CHARIOT" at the near edge · 3 ✓ · 4 ✓ · 5 ✓ room matches the start frame, no mirror · 6 ? listen-check · 7 ~0.8 s hold, half-smile and slow blink · 8 ✓ card lands ~2.3 s. Minor: the card shows its face briefly while falling almost upright before settling.
 
 **Final set:** clip 1 = take 3, clip 2 = take 2, clip 3 = take 2. Total spent on video this batch: 39 + 42×6 = 291 credits (first takes of clips 2–3 and takes 1–2 of clip 1 were the paid lessons; the end-frame method now prevents the orientation fail).
+
+**Virality Predictor, clip 3 take 2 (raw, no captions)**, job `02970394-fcc7-4eab-bf21-a5ab430365d7`: overall 56 · viral potential 58 · brain engagement 48 · hook (0–3 s) 40 · sustain 100. Attention dips 6–10 s (mid-speech), peaks on the last second. Takeaway for the edit: the first 3 s (silent deck lift) is the weak spot, so the on-screen hook text must be there from frame 1. Proxy metrics only.
