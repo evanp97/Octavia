@@ -15,3 +15,5 @@ For the reading-room shot (480×854 ASS canvas): Hook style alignment 2, MarginL
 Keep the posted caption to one or two lines so it doesn't cover the landed card. Check a still before rendering: extract the frame with `-ss` **after** `-i`, or timed captions won't show.
 
 History: 29 Sep, hooks at the top clashed with TikTok's tabs (user screenshot); moved to the lower-middle band.
+
+**Framing note for future jumper shoots (29 Sep, TikTok Studio preview):** the landed card sits in the bottom ~15% of the frame, so TikTok's username, caption and AI label cover part of it. For the next set of start/end frames, frame slightly lower and wider (camera a touch lower, deck and card further from the table edge) so the landed card sits between 65% and 78% down, above the caption area. Until then, keep the posted caption to one short line.
