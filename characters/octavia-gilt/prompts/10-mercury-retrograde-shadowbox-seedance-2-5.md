@@ -67,3 +67,10 @@ ON-SCREEN TEXT: none. (Added in post.)
 Audio: outdoor ambience only (distant city, a pigeon, footsteps); no music, no speech.
 Mood & tempo: deadpan, then sudden, then deadpan.
 ```
+
+## Results
+
+- Take 1, job `acb90aef-fcbb-44d3-be51-17fae2b2f851`: failed on Higgsfield's side with no reason given; 30 credits refunded automatically.
+- **Take 2**, job `cedb82da-dd6a-4c71-a0f9-6a13b64f561d`, 30 credits, 10.04 s → `videos/10-mercury-retrograde-shadowbox-480p.mp4`; upload file with text → `videos/upload/10-mercury-retrograde-shadowbox-1080x1920.mp4`.
+  - Checklist: 1 ✓ reads as Octavia (bob, gold liner, oxblood lip) · 2 ✓ outfit incl. trousers and ankle boots · 3 ✓ hands hold up in the punches (no melting seen at 2 fps) · 4 ✓ deadpan ~2.5 s, guard up, jabs and a bob, face serious · 5 ✓ generic columns and steps, passers-by far back, no signs · 6 ✓ straightens blazer, smooths hair, walks up the steps (loops).
+  - Minor: one frame at ~7.5 s has the bob flipping oddly as she smooths it; the camera is locked rather than handheld.
