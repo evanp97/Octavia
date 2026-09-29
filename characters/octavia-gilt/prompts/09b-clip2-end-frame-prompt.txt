@@ -1,0 +1,67 @@
+TOP PRIORITY (read first):
+START/END FRAMES: the video begins exactly on the start frame and ends exactly on the end frame. The card that falls is the card lying face-up in the end frame: it lands in exactly that spot and exactly that orientation (title nearest the camera, picture upright for the viewer) and never moves or rotates after landing. The room, lighting and framing stay exactly as in the start frame throughout; no mirrors, nothing added.
+
+1. Face and identity match @image1 100% for the entire take: same woman, same age, same features.
+2. She speaks ONLY English, lip-synced exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices.
+3. Relit into the room: she must look physically present in the room of the start frame, never a cut-out pasted from a white background.
+4. PROP RULE: one face-down tarot deck (backs exactly as @image3) rests on the velvet in front of her from the very first frame. Near the start she picks it up; exactly ONE card slides out from the bottom, turns over sideways (rolling over its long edge, never end over end) and lands face-up on the velvet just in front of the deck, fully in frame and the right way up for the viewer: its title banner ("THE MAGICIAN") at the edge nearest the camera, its roman numeral at the edge nearest her, the picture upright as seen by the camera, exactly as @image2 looks. It lands already in this orientation and lies completely still for the rest of the clip. It never falls standing upright, never drops straight down edge-on, never pops into place. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
+5. Casual phone video, never a commercial. Eyes open except natural blinks.
+
+=== REFERENCE KEY (attach in this order; plus the start frame and end frame) ===
+@image1 = character sheet: identity reference ONLY (face, hair, outfit), NEVER its lighting.
+@image2 = the tarot card for this clip (The Magician) (real 1909 Rider–Waite–Smith artwork): this exact card face is the card that falls out of the deck and lands face-up; reproduce its artwork faithfully, same colours and composition, no invented text.
+@image3 = the card back (real 1909 Rider–Waite–Smith "Roses and Lilies" design): every face-down card in the deck shows this back; the jumper card shows this back while falling, then lands face-up as @image2. Keep the pattern faithful, no invented text or logos.
+@audio1 = pre-generated voice-over: this audio file is the ONLY spoken content; use it exactly as recorded. Delivery: dry, low, unhurried; the transit named flatly, the instruction warm but firm, the last fragment dry.
+
+CHARACTER (verbatim): genuinely mature 58-year-old Southern European woman with warm olive skin, clearly reads LATE FIFTIES — NOT thirty, NOT forty. High cheekbones, long elegant straight nose, defined jaw, dark brown heavy-lidded eyes, fine crow's feet and soft lines around the mouth. Glossy jet-black blunt chin-length bob. (signature anchor — a small dark mole high on her right cheekbone; second anchor — three thin gold rings on her right hand, one each on her index, middle and ring fingers.) SIGNATURE GOLD MAKEUP — fine winged metallic gold liner, groomed dark brows, deep oxblood matte lip.
+OUTFIT: long tailored oxblood velvet blazer with plain gold buttons, black fine-knit turtleneck, small gold hoop earrings, one round gold pendant with an original abstract sun design.
+
+CRITICAL — RELIGHT: discard @image1's studio lighting completely and relight her from scratch to the room. Key light: the brass lamp with the amber pleated shade at frame-left, warm, lighting the left side of her face and catching the gold liner and the pendant. Fill: soft cool grey daylight from the curtained window at frame-right, dim. Colour bounce: the oxblood velvet tablecloth throws a warm red-brown glow up under her chin and jaw; small gold glints on the blazer buttons. True contact shadows where her hands rest on the velvet and behind her shoulders on the chair. She must look physically present and photographed in the location — never a cut-out pasted from a white background; never brighter than the environment. LIGHT STABILITY: the lighting state is constant — not a time-lapse.
+
+IMAGE QUALITY: clean modern flagship phone video: clean, sharp, no noise, no haze, no vignette, no cinematic grade, no film grain; real skin with pores and fine lines, no smoothing; no waxiness, no plastic, no AI-smooth face.
+
+Style: authentic phone video she recorded herself for social media; UGC, never produced.
+
+Camera movement: filmed on a phone leaning against a stack of old books at the near edge of the table (the phone itself is never visible), facing her at seated eye level, medium close-up from mid-chest up, a little headroom, a strip of velvet table at the bottom of frame with the deck and, once it falls, the face-up card clearly visible. Opens with one soft settle-wobble, then locked with a slight casual tilt, subtle sensor breathing, one autofocus breath. No zoom, no cuts, no camera moves.
+
+ACTING TASK — OCTAVIA (fully invested; the work reads through the eyes and the stillness):
+SCENE DIRECTION (unspoken): she's giving the viewer one practical note for the week, the way she'd tell a client what a piece is really worth.
+MOTIVE: she's watched people waste a whole week waiting for permission.
+GOAL: the viewer does the one thing she says.
+OBSTACLE: they want a prophecy; she's giving them a chore.
+TACTIC: she names the transit like a lot number, then says the instruction straight to the lens and checks it landed.
+Opening (every clip, before she speaks; the audio starts with about 1.5 s of silence):
+- 0.0–0.4s: one soft settle-wobble; the face-down deck rests on the velvet in front of her, her right hand already moving to it, lips closed. No idle pause: she reaches for the deck straight away.
+- 0.4–1.5s: she picks the deck up in her right hand, only a hand's width above the velvet, tilting it slightly towards the camera as it rises; the bottom card slides loose, turns over sideways in the air (rolling over its long edge, left to right) with a soft flutter and lands face-up on the velvet just in front of the deck, fully in frame, a hand's length above the bottom edge of frame, the right way up for the camera (title banner nearest the camera, picture upright as in @image2); it skids a little and settles flat without rotating. She glances down at it and sets the deck back where it was. Lips closed.
+Moment to moment: 
+- "Look who fell out." eyes on the fallen card, a flicker of amusement.
+- "Mercury hits Scorpio on Wednesday." eyes up to the lens.
+- "You'll get suspicious." a slow knowing look.
+- "Don't check their phone." flat, holding the lens, a tiny shake of the head.
+- "Just ask them, darling." softer; the left eyebrow slowly rises.
+(Every take: the card that lands is @image2, the deck backs are @image3.)
+(Safety: gaze always engaged in the task, never frozen or glassy; natural blink cadence. After the last word she stays alive in the silence: soft settle, half-smile, breath, blink.)
+
+Physics: a real playing-card-weight fall: the card slides off the bottom of the deck, turns over sideways across its long edge with a light flutter (never end over end, so it cannot land upside down), lands flat with a small skid on the velvet and stays still (never stiff, upright or board-like); velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
+
+Composition: she sits centred in the green wingback chair, the velvet table edge across the bottom of frame with the deck and the fallen card on it (the landed card sits well inside the frame, never cropped by the bottom edge), the lamp glowing at frame-left, the dark still-life painting behind her, calm dark upper third (captions go there). Nothing else in the room changes.
+
+Consistency: face and identity match @image1 100% for the entire take; the mole stays high on her right cheekbone; hair stays entirely jet-black; room matches the start frame exactly.
+
+Editing: one continuous take, no cuts.
+Technical: 9:16 vertical, 14 seconds.
+ON-SCREEN TEXT: none. (Added in post.)
+
+Audio: lip-sync exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices; speaks ONLY English, never Chinese or any other language. Room tone only under the voice: the faint tick of a clock, a soft creak of the chair. No music.
+
+Mood & tempo: dry, warm underneath, unhurried.
+
+SHOT BREAKDOWN (audio 13.9 s: silent 0.0–1.5s, speech 1.5–12.7s, silent after):
+0.0–0.4s — one soft settle-wobble; her right hand is already reaching for the face-down deck (no idle pause), lips closed.
+0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways with a soft flutter and lands face-up, fully in frame, just in front of the deck, the right way up for the camera (The Magician, @image2); it skids a little and settles; she sets the deck back down. Lips closed.
+1.5–2.9s — "Look who fell out." eyes on the fallen card, a flicker of amusement.
+2.9–6.1s — "Mercury hits Scorpio on Wednesday." eyes rise to the lens.
+6.1–8.5s — "You'll get suspicious." a slow knowing look.
+8.5–10.5s — "Don't check their phone." flat, holding the lens, a tiny shake of the head.
+10.5–12.7s — "Just ask them, darling." softer; the left eyebrow slowly rises.
+12.7–14.0s — after the last word she lets it land: lips close softly, a tiny satisfied half-smile at one corner of the mouth, the eyebrow eases back down slowly, one natural blink, a small breath out through the nose, shoulders settle a fraction into the chair; eyes stay on the lens the whole time. Alive and relaxed, not frozen, not a still image; no new words, no mouth movement, no reaching for the cards.

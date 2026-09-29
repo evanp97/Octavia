@@ -196,3 +196,7 @@ Medias per clip: `start_image` 48d2beae… · `end_image` (clip's end frame) · 
 
 Prompt changes from the text-only version: reference key renumbered as above, plus this block at the top:
 "START/END FRAMES: the video begins exactly on the start frame and ends exactly on the end frame. The card that falls is the card lying face-up in the end frame: it lands in exactly that spot and exactly that orientation (title nearest the camera, picture upright for the viewer) and never moves or rotates after landing. The room, lighting and framing stay exactly as in the start frame throughout; no mirrors, nothing added."
+
+**Clip 2 — take 2 (end-frame method)**, job `54902f7c-fab3-4980-9670-a4aed6df3950`, 42 credits → `videos/09-clip2-mercury-scorpio-magician-480p-take2.mp4`
+- 1 ✓ · 2 ✓ The Magician lands the right way up, "THE MAGICIAN" at the near edge · 3 ✓ in frame, still · 4 ✓ · 5 ✓ room matches the start frame (no mirror) · 6 ? listen-check · 7 ~0.8 s after the last word, lips closed, half-smile, blink · 8 ✓ card lands ~2.2 s.
+- End-frame method confirmed working. Prompts saved as `prompts/09b-clip2-end-frame-prompt.txt` / `09b-clip3-end-frame-prompt.txt`.
