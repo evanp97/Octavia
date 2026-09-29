@@ -178,3 +178,7 @@ SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent afte
 History: take 1 failed 2, 3, 7. Take 2 failed 2 (upside down; model flipped the card end over end) and 8 (2.3 s idle before the lift), speech rushed.
 
 (A 15-credit silent fall test was offered on 29 Sep; the user chose to go straight to a full retake.)
+
+**Clip 1 — take 3**, job `71a8d7be-5b8d-42f7-90f8-5da79f063972`, 42 credits, 14.04 s → `videos/09-clip1-mars-leo-strength-480p-take3.mp4`
+- Checklist: 1 ✓ one deck, one card · 2 ✓ lands the right way up for the viewer, "STRENGTH" readable at the near edge · 3 ✓ fully in frame, still after landing · 4 ✓ backs match · 5 ✓ face, mole, rings, outfit, room · 6 ? speech ~3.3–12.9 s, again ~1 s shorter than the voice file (Seedance compresses it); listen-check · 7 ✓ ~1 s after the last word: half-smile, then a slow contented eye-close · 8 ✓ she reaches at 0 s, card lands ~2.2 s.
+- This fall wording (sideways turn, orientation described by position, no idle start) is the locked jumper for clips 2 and 3.
