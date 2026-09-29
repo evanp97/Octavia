@@ -107,3 +107,38 @@ New card every week. Octavia is an AI-generated character. Entertainment and sel
 #[transit] #tarot #horoscope
 ```
 Settings on every Short: Audience "not made for kids" · Altered or synthetic content: Yes · comments on · add to a playlist "This week's sky".
+
+## Instagram Reels (auto-shared to the Facebook Page)
+
+Only the first line shows over the Reel, so it carries the hook; the question underneath drives comments. The same text goes to Facebook via "Share to Facebook".
+
+**Clip 1**
+```
+Mars is in Leo. Ask for what you want this week.
+What's the thing you've been too polite to ask for? 👇
+Save this and come back Friday to tell me I was wrong.
+Entertainment only · AI creator
+#tarot #astrology #marsinleo #horoscope #tarotreading
+```
+
+**Clip 2**
+```
+Mercury hits Scorpio Wednesday. Don't check their phone.
+Be honest: have you ever? 👀
+Save this and come back Friday to tell me I was wrong.
+Entertainment only · AI creator
+#tarot #astrology #mercuryinscorpio #horoscope #tarotreading
+```
+
+**Clip 3**
+```
+The moon's in Cancer Saturday. Call your mum back.
+Who's the call you've been putting off? Initials only.
+Save this and come back Friday to tell me I was wrong.
+Entertainment only · AI creator
+#tarot #astrology #cancermoon #horoscope #tarotreading
+```
+
+**Every Reel (Instagram):** cover = `brand/ig-reel-cover-clip*.png` · Share to Facebook: on · Advanced settings → AI label: on · Rename audio → `Octavia Gilt · original sound` · Alt text (accessibility): "Octavia, a woman in an oxblood velvet blazer, lifts a tarot deck; one card falls face-up: [card name]." · Location, tags, products: none.
+
+**Facebook (if it's posted there natively instead of auto-shared):** same text, but Facebook needs fewer hashtags; keep two (`#tarot #astrology`) and lead with the question, because Facebook ranks comments heavily.
