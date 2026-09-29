@@ -200,3 +200,8 @@ Prompt changes from the text-only version: reference key renumbered as above, pl
 **Clip 2 — take 2 (end-frame method)**, job `54902f7c-fab3-4980-9670-a4aed6df3950`, 42 credits → `videos/09-clip2-mercury-scorpio-magician-480p-take2.mp4`
 - 1 ✓ · 2 ✓ The Magician lands the right way up, "THE MAGICIAN" at the near edge · 3 ✓ in frame, still · 4 ✓ · 5 ✓ room matches the start frame (no mirror) · 6 ? listen-check · 7 ~0.8 s after the last word, lips closed, half-smile, blink · 8 ✓ card lands ~2.2 s.
 - End-frame method confirmed working. Prompts saved as `prompts/09b-clip2-end-frame-prompt.txt` / `09b-clip3-end-frame-prompt.txt`.
+
+**Clip 3 — take 2 (end-frame method)**, job `a80805d7-52fa-4ccd-a37d-7481a4d551c5`, 42 credits → `videos/09-clip3-cancer-moon-chariot-480p-take2.mp4`
+- 1 ✓ · 2 ✓ The Chariot lands the right way up, "THE CHARIOT" at the near edge · 3 ✓ · 4 ✓ · 5 ✓ room matches the start frame, no mirror · 6 ? listen-check · 7 ~0.8 s hold, half-smile and slow blink · 8 ✓ card lands ~2.3 s. Minor: the card shows its face briefly while falling almost upright before settling.
+
+**Final set:** clip 1 = take 3, clip 2 = take 2, clip 3 = take 2. Total spent on video this batch: 39 + 42×6 = 291 credits (first takes of clips 2–3 and takes 1–2 of clip 1 were the paid lessons; the end-frame method now prevents the orientation fail).
