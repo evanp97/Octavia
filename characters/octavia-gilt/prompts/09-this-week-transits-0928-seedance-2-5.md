@@ -44,7 +44,7 @@ TOP PRIORITY (read first):
 1. Face and identity match @image1 100% for the entire take: same woman, same age, same features.
 2. She speaks ONLY English, lip-synced exactly to @audio1; lips completely still when the audio is silent; no added words, no other voices.
 3. Relit into the room: she must look physically present in @image2, never a cut-out pasted from a white background.
-4. PROP RULE: one face-down tarot deck (backs exactly as @image4) rests on the velvet in front of her from the very first frame. Near the start she picks it up; exactly ONE card slides out from the bottom, tips over and lands face-up on the velvet just in front of the deck, fully in frame and upright to the camera (its picture and title read the right way up for the viewer), then lies completely still for the rest of the clip. It never falls standing upright, never drops straight down edge-on, never pops into place. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
+4. PROP RULE: one face-down tarot deck (backs exactly as @image4) rests on the velvet in front of her from the very first frame. Near the start she picks it up; exactly ONE card slides out from the bottom, turns over sideways (rolling over its long edge, never end over end) and lands face-up on the velvet just in front of the deck, fully in frame and the right way up for the viewer: its title banner at the edge nearest the camera, its roman numeral at the edge nearest her, the picture upright as seen by the camera, exactly as @image3 looks. It lands already in this orientation and lies completely still for the rest of the clip. It never falls standing upright, never drops straight down edge-on, never pops into place. No other cards ever appear; the deck never multiplies or changes size; no shuffling. No phone, no other props.
 5. Casual phone video, never a commercial. Eyes open except natural blinks.
 
 === REFERENCE KEY (attach in this order) ===
@@ -73,12 +73,12 @@ OBSTACLE: they want a prophecy; she's giving them a chore.
 TACTIC: she names the transit like a lot number, then says the instruction straight to the lens and checks it landed.
 Opening (every clip, before she speaks; the audio starts with about 1.5 s of silence):
 - 0.0–0.4s: one soft settle-wobble; the face-down deck rests on the velvet in front of her, her hands resting either side of it, lips closed.
-- 0.4–1.5s: she picks the deck up in her right hand, only a hand's width above the velvet, tilting it slightly towards the camera as it rises; the bottom card slides loose, tips over in the air with a soft flutter and lands face-up on the velvet just in front of the deck, fully in frame, a hand's length above the bottom edge of frame; it skids a little and settles flat. She glances down at it and sets the deck back where it was. Lips closed.
+- 0.4–1.5s: she picks the deck up in her right hand, only a hand's width above the velvet, tilting it slightly towards the camera as it rises; the bottom card slides loose, turns over sideways in the air (rolling over its long edge, left to right) with a soft flutter and lands face-up on the velvet just in front of the deck, fully in frame, a hand's length above the bottom edge of frame, the right way up for the camera (title banner nearest the camera, picture upright as in @image3); it skids a little and settles flat without rotating. She glances down at it and sets the deck back where it was. Lips closed.
 Moment to moment: [CLIP BEATS — paste the block for this clip from "Beat blocks" above]
 (Every take: the card that lands is @image3, the deck backs are @image4.)
 (Safety: gaze always engaged in the task, never frozen or glassy; natural blink cadence. After the last word she stays alive in the silence: soft settle, half-smile, breath, blink.)
 
-Physics: a real playing-card-weight fall: the card slides off the bottom of the deck, tips over lengthways with a light flutter, lands flat with a small skid on the velvet and stays still (never stiff, upright or board-like); velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
+Physics: a real playing-card-weight fall: the card slides off the bottom of the deck, turns over sideways across its long edge with a light flutter (never end over end, so it cannot land upside down), lands flat with a small skid on the velvet and stays still (never stiff, upright or board-like); velvet and hair move naturally; blazer creases when she shifts; the chair takes her weight.
 
 Composition: she sits centred in the green wingback chair, the velvet table edge across the bottom of frame with the deck and the fallen card on it (the landed card sits well inside the frame, never cropped by the bottom edge), the lamp glowing at frame-left, the dark still-life painting behind her, calm dark upper third (captions go there). Nothing else in the room changes.
 
@@ -101,7 +101,7 @@ SHOT BREAKDOWN: [paste this clip's fitted breakdown from below]
 ```
 SHOT BREAKDOWN (audio 13.6 s: silent 0.0–1.5s, speech 1.5–12.3s, silent after):
 0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
-0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, tips over with a soft flutter and lands face-up, fully in frame, just in front of the deck (Strength, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
+0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways with a soft flutter and lands face-up, fully in frame, just in front of the deck, the right way up for the camera (Strength, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
 1.5–2.9s — "This one jumped." eyes on the fallen card, a flicker of amusement.
 2.9–8.0s — "Mars is in Leo, so ask for what you want." eyes rise to the lens, firm.
 8.0–10.7s — "The date. The window seat." counting them off with small movements of her eyes, dry.
@@ -113,7 +113,7 @@ SHOT BREAKDOWN (audio 13.6 s: silent 0.0–1.5s, speech 1.5–12.3s, silent afte
 ```
 SHOT BREAKDOWN (audio 13.9 s: silent 0.0–1.5s, speech 1.5–12.7s, silent after):
 0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
-0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, tips over with a soft flutter and lands face-up, fully in frame, just in front of the deck (The Magician, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
+0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways with a soft flutter and lands face-up, fully in frame, just in front of the deck, the right way up for the camera (The Magician, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
 1.5–2.9s — "Look who fell out." eyes on the fallen card, a flicker of amusement.
 2.9–6.1s — "Mercury hits Scorpio on Wednesday." eyes rise to the lens.
 6.1–8.5s — "You'll get suspicious." a slow knowing look.
@@ -126,7 +126,7 @@ SHOT BREAKDOWN (audio 13.9 s: silent 0.0–1.5s, speech 1.5–12.7s, silent afte
 ```
 SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent after):
 0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
-0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, tips over with a soft flutter and lands face-up, fully in frame, just in front of the deck (The Chariot, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
+0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways with a soft flutter and lands face-up, fully in frame, just in front of the deck, the right way up for the camera (The Chariot, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
 1.5–3.2s — "Pushy, this one." eyes on the fallen card, dry.
 3.2–6.5s — "Saturday's moon is in Cancer." eyes rise to the lens.
 6.5–8.3s — "Call your mum back." firm.
@@ -161,5 +161,32 @@ SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent afte
 **Clip 1 — take 2**, job `9da8465b-c1ef-478f-aba0-dcd973470089`, 42 credits, 14.04 s → `videos/09-clip1-mars-leo-strength-480p-take2.mp4`
 - Fall much more natural: low lift, the card slides off the bottom of the deck, flutters and lands face-up fully in frame (~3.7 s), static from 4.0 s.
 - Ending works: ~1.2 s after the last word with lips closed, a half-smile and eyes on the lens.
-- Card landed upside down to the viewer (reads as Strength reversed). Fixed in edit: real upright card warped onto it from 3.85 s → `videos/09-clip1-mars-leo-strength-480p-take2-cardfix.mp4`. For clips 2 and 3 add: "lands upright to the camera: the card's picture and title read the right way up for the viewer".
+- Card landed upside down to the viewer (reads as Strength reversed). Fixed in edit: real upright card warped onto it from 3.85 s → `videos/09-clip1-mars-leo-strength-480p-take2-cardfix.mp4`. The overlay fix was rejected by the user ("looks really bad"), file deleted: a wrong card means a retake, never a pinned image. Take 2 is not usable.
 - Timing drift: the model waited ~2.3 s before picking up the deck, so speech starts ~4.3 s instead of 1.5 s and runs faster than the voice file (the spoken part is ~1.5 s shorter). Listen-check that every word is there. The opening can be trimmed ~1 s in edit.
+
+## Failure checklist (check every take frame by frame before showing it)
+
+1. Exactly one deck, exactly one card falls; no extra cards appear.
+2. The card turns over sideways and lands **the right way up for the viewer** (title banner nearest the camera, picture upright as in the card image). Upside down = fail (reads as reversed).
+3. The card lands fully in frame and doesn't move after landing.
+4. Deck backs match the card-back image.
+5. Face, mole (right cheekbone), three rings on her right hand, outfit, pendant, room match the refs.
+6. Every word of the voice line is there and in sync; nothing rushed or dropped.
+7. At least 1 s after the last word, lips closed, alive (half-smile, blink, breath), not frozen.
+8. The card falls within the first ~2 s (not a long idle start).
+
+History: take 1 failed 2, 3, 7. Take 2 failed 2 (upside down; model flipped the card end over end) and 8 (2.3 s idle before the lift), speech rushed.
+
+## Fall test (silent, 5 s, 480p, 15 credits) — run before any more full clips
+
+Same medias minus the audio (character sheet, reading room, Strength, card back). Prompt: the full video prompt above with these changes: no speech (she stays silent the whole time, lips closed), "Technical: 9:16 vertical, 5 seconds", no voice lines in "Moment to moment", and this breakdown:
+
+```
+SHOT BREAKDOWN (silent, 5 s):
+0.0–0.3s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it.
+0.3–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways (rolling over its long edge, left to right) with a soft flutter and lands face-up just in front of the deck, fully in frame, the right way up for the camera: title banner "STRENGTH" at the edge nearest the camera, the woman and lion upright exactly as in @image3; it skids a little and settles without rotating.
+1.5–2.5s — she sets the deck back down and glances at the card, a flicker of amusement.
+2.5–5.0s — she looks up to the lens, lips closed, relaxed; the card lies still.
+```
+
+Pass (checks 1–4 and 8) → the same fall wording goes into clips 1–3 unchanged. Fail → rewrite the fall and test again at 15 credits, not 42.

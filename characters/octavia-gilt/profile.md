@@ -32,7 +32,7 @@ Long tailored oxblood velvet blazer with plain gold buttons, black fine-knit tur
 
 ## Production rules
 
-- Cards appear **in the generated video** (decided 28 Sep 2026): the real card image (public-domain 1909 Rider–Waite–Smith only, never modern copyrighted decks) is attached to Seedance as a reference so the card is part of the scene. Her hands stay empty except for the "jumper" move: she lifts a face-down deck from the table and one card slips out and lands face-up on the velvet. No shuffling or fine card handling. If the model garbles the card face, fix it in editing by pinning the real image over it.
+- Cards appear **in the generated video** (decided 28 Sep 2026): the real card image (public-domain 1909 Rider–Waite–Smith only, never modern copyrighted decks) is attached to Seedance as a reference so the card is part of the scene. Her hands stay empty except for the "jumper" move: she lifts a face-down deck from the table and one card slips out and lands face-up on the velvet. No shuffling or fine card handling. **The card must land the right way up for the viewer** (title banner at the edge nearest the camera, numeral at the edge nearest her): an upside-down card reads as "reversed" and changes the meaning. It turns over sideways, never end over end. Pinning the real image over a wrong card in editing was tried and looks bad (29 Sep): it is not a fix; a wrong card means a retake.
 - Image quality look: **clean modern flagship** phone video.
 - No personal paid readings. Products are reflection tools (journals, spreads, workbooks), framed as entertainment and self-reflection.
 - AI disclosure in the bio and via the platform's AI creator setting on every account.

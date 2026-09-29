@@ -10,7 +10,7 @@ The same ritual opens every transit video, so it becomes her signature: the face
 
 - **Repeats (recognisable):** the lift, the fall, the card landing face-up at the front, her glance at it, the eyebrow at the end. Same prompt block every time.
 - **Changes (so it doesn't go stale):** her 2–4 word reaction to the card, the card, the transit, the advice.
-- **How the fall looks (from take 1 review):** low lift, deck tilted slightly to camera, the bottom card slides off, tips over with a soft flutter and lands face-up just in front of the deck with a small skid, fully in frame. Never upright or board-like.
+- **How the fall looks (from take 1 review):** low lift, deck tilted slightly to camera, the bottom card slides off, tips over with a soft flutter and lands face-up just in front of the deck with a small skid, fully in frame. Never upright or board-like. It turns over sideways (never end over end) and lands **the right way up for the viewer**; upside down reads as reversed and is a retake (overlay fixes look bad, rejected 29 Sep).
 - **Ending:** she holds her look for at least 1 s after the last word (1.2 s of silence added to the end of the voice file; clips are 14 s).
 - **On screen, first time a card appears:** a small gold line explaining the link, e.g. "Strength · Leo's card".
 
