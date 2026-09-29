@@ -72,7 +72,7 @@ GOAL: the viewer does the one thing she says.
 OBSTACLE: they want a prophecy; she's giving them a chore.
 TACTIC: she names the transit like a lot number, then says the instruction straight to the lens and checks it landed.
 Opening (every clip, before she speaks; the audio starts with about 1.5 s of silence):
-- 0.0–0.4s: one soft settle-wobble; the face-down deck rests on the velvet in front of her, her hands resting either side of it, lips closed.
+- 0.0–0.4s: one soft settle-wobble; the face-down deck rests on the velvet in front of her, her right hand already moving to it, lips closed. No idle pause: she reaches for the deck straight away.
 - 0.4–1.5s: she picks the deck up in her right hand, only a hand's width above the velvet, tilting it slightly towards the camera as it rises; the bottom card slides loose, turns over sideways in the air (rolling over its long edge, left to right) with a soft flutter and lands face-up on the velvet just in front of the deck, fully in frame, a hand's length above the bottom edge of frame, the right way up for the camera (title banner nearest the camera, picture upright as in @image3); it skids a little and settles flat without rotating. She glances down at it and sets the deck back where it was. Lips closed.
 Moment to moment: [CLIP BEATS — paste the block for this clip from "Beat blocks" above]
 (Every take: the card that lands is @image3, the deck backs are @image4.)
@@ -100,7 +100,7 @@ SHOT BREAKDOWN: [paste this clip's fitted breakdown from below]
 **Clip 1 — Mars in Leo** (audio 12.34 s; speech starts 1.55 s)
 ```
 SHOT BREAKDOWN (audio 13.6 s: silent 0.0–1.5s, speech 1.5–12.3s, silent after):
-0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
+0.0–0.4s — one soft settle-wobble; her right hand is already reaching for the face-down deck (no idle pause), lips closed.
 0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways with a soft flutter and lands face-up, fully in frame, just in front of the deck, the right way up for the camera (Strength, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
 1.5–2.9s — "This one jumped." eyes on the fallen card, a flicker of amusement.
 2.9–8.0s — "Mars is in Leo, so ask for what you want." eyes rise to the lens, firm.
@@ -112,7 +112,7 @@ SHOT BREAKDOWN (audio 13.6 s: silent 0.0–1.5s, speech 1.5–12.3s, silent afte
 **Clip 2 — Mercury in Scorpio** (audio 12.66 s; speech starts 1.55 s)
 ```
 SHOT BREAKDOWN (audio 13.9 s: silent 0.0–1.5s, speech 1.5–12.7s, silent after):
-0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
+0.0–0.4s — one soft settle-wobble; her right hand is already reaching for the face-down deck (no idle pause), lips closed.
 0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways with a soft flutter and lands face-up, fully in frame, just in front of the deck, the right way up for the camera (The Magician, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
 1.5–2.9s — "Look who fell out." eyes on the fallen card, a flicker of amusement.
 2.9–6.1s — "Mercury hits Scorpio on Wednesday." eyes rise to the lens.
@@ -125,7 +125,7 @@ SHOT BREAKDOWN (audio 13.9 s: silent 0.0–1.5s, speech 1.5–12.7s, silent afte
 **Clip 3 — Cancer moon** (audio 12.77 s; speech starts 1.55 s)
 ```
 SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent after):
-0.0–0.4s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it, lips closed.
+0.0–0.4s — one soft settle-wobble; her right hand is already reaching for the face-down deck (no idle pause), lips closed.
 0.4–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways with a soft flutter and lands face-up, fully in frame, just in front of the deck, the right way up for the camera (The Chariot, @image3); it skids a little and settles; she sets the deck back down. Lips closed.
 1.5–3.2s — "Pushy, this one." eyes on the fallen card, dry.
 3.2–6.5s — "Saturday's moon is in Cancer." eyes rise to the lens.
@@ -177,16 +177,4 @@ SHOT BREAKDOWN (audio 14.0 s: silent 0.0–1.5s, speech 1.5–12.8s, silent afte
 
 History: take 1 failed 2, 3, 7. Take 2 failed 2 (upside down; model flipped the card end over end) and 8 (2.3 s idle before the lift), speech rushed.
 
-## Fall test (silent, 5 s, 480p, 15 credits) — run before any more full clips
-
-Same medias minus the audio (character sheet, reading room, Strength, card back). Prompt: the full video prompt above with these changes: no speech (she stays silent the whole time, lips closed), "Technical: 9:16 vertical, 5 seconds", no voice lines in "Moment to moment", and this breakdown:
-
-```
-SHOT BREAKDOWN (silent, 5 s):
-0.0–0.3s — one soft settle-wobble; the face-down deck rests on the velvet, her hands either side of it.
-0.3–1.5s — she picks the deck up a hand's width in her right hand, tilting it towards the camera; the bottom card slides loose, turns over sideways (rolling over its long edge, left to right) with a soft flutter and lands face-up just in front of the deck, fully in frame, the right way up for the camera: title banner "STRENGTH" at the edge nearest the camera, the woman and lion upright exactly as in @image3; it skids a little and settles without rotating.
-1.5–2.5s — she sets the deck back down and glances at the card, a flicker of amusement.
-2.5–5.0s — she looks up to the lens, lips closed, relaxed; the card lies still.
-```
-
-Pass (checks 1–4 and 8) → the same fall wording goes into clips 1–3 unchanged. Fail → rewrite the fall and test again at 15 credits, not 42.
+(A 15-credit silent fall test was offered on 29 Sep; the user chose to go straight to a full retake.)

@@ -28,7 +28,6 @@ This repo holds AI influencer characters: their fixed identity, prompts, scripts
 - Save every finished prompt, script or product into that character's folder, numbered, rather than leaving it only in chat.
 - Before generating anything that spends credits, show the prompt and the cost estimate and wait for a go-ahead.
 - **Pre-flight before every paid generation (credits are finite):** gather every input the piece needs first (reference images, card images, voice line, locked refs, prompt with timings) and check the list is complete. Never start a paid generation, including a cheap voice line, while any input is missing. Tick the checklist in the prompt file before asking for the go-ahead.
-- **Test new motion cheaply first:** any new or changed prop move, camera move or action (e.g. a card fall) gets a short silent test clip at 480p (5 s ≈ 15 credits) before it goes into full talking clips. Only a passed test goes into the full prompt.
 - **Check every result against the prompt's failure checklist** (frame by frame, before showing it) and write down what failed and the fix in the prompt file, so the same mistake is never paid for twice.
 - Every character is disclosed as AI (bio + platform AI creator setting). Keep content within the skills' safety rules: no medical, financial or guaranteed-outcome claims.
 - Don't commit account logins, API keys, sales data or personal info.
