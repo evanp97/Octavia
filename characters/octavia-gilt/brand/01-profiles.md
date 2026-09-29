@@ -33,21 +33,33 @@ AI creator · entertainment only
 
 ## YouTube (Shorts)
 
-- **Channel name (35/50):** `Octavia Gilt · AI Tarot & Astrology`
+- **Channel name:** `Octavia Gilt · Tarot & Astrology` (AI disclosure goes in the description, the "altered or synthetic content" setting and every caption)
 - **Handle:** @octaviagilt
-- **Description:**
+- **Banner:** `brand/youtube-banner-2560x1440.png` (everything important sits inside the 1546×423 safe area, so it works on phone, desktop and TV)
+- **Description (the first two lines show on the channel page, so they carry the search words):**
 
 ```
-Thirty years as an auction-house appraiser, telling people what their heirlooms were really worth. Now I appraise your week.
+Weekly tarot and astrology, minus the fluff. One card jumps out of the deck, and I tell you what this week's sky actually means for you, in plain English.
 
-Every week: one tarot card jumps out of the deck, and I tell you what this week's sky means for you in plain English. Transits, cards, and one thing to actually do about it.
+I spent thirty years as an auction-house appraiser, telling people what their heirlooms were really worth. Now I appraise your week.
 
-New Shorts every week. Come back Friday and tell me I was wrong.
+What you'll get:
+· This week's sky: the transits that matter, and one thing to do about each
+· The jumper: the card that falls out of the deck is the card for the week
+· Friday check-ins: come back and tell me I was wrong
 
-Octavia is an AI-generated character. Everything here is for entertainment and self-reflection only. No predictions of fact, no medical, legal or financial advice.
+New Shorts every week. Subscribe, and save the ones you want to hold me to.
+
+About me: Octavia is an AI-generated character. Everything here is for entertainment and self-reflection only. No predictions of fact, and no medical, legal or financial advice.
 ```
 
-- Banner (desktop and TV): later. A wide still of the reading room with the name in gold would work; not needed to start.
+- **Channel keywords** (Studio → Settings → Channel → Basic info → Keywords):
+
+```
+tarot, tarot reading, weekly tarot, astrology, horoscope, weekly horoscope, zodiac, transits, mercury retrograde, full moon, new moon, tarot card of the day, rider waite smith, octavia gilt
+```
+
+- **Links** (Customization → Basic info): add TikTok and Instagram now; the journal later.
 
 ## Voice check
 
