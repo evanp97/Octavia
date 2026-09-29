@@ -182,3 +182,17 @@ History: take 1 failed 2, 3, 7. Take 2 failed 2 (upside down; model flipped the 
 **Clip 1 — take 3**, job `71a8d7be-5b8d-42f7-90f8-5da79f063972`, 42 credits, 14.04 s → `videos/09-clip1-mars-leo-strength-480p-take3.mp4`
 - Checklist: 1 ✓ one deck, one card · 2 ✓ lands the right way up for the viewer, "STRENGTH" readable at the near edge · 3 ✓ fully in frame, still after landing · 4 ✓ backs match · 5 ✓ face, mole, rings, outfit, room · 6 ? speech ~3.3–12.9 s, again ~1 s shorter than the voice file (Seedance compresses it); listen-check · 7 ✓ ~1 s after the last word: half-smile, then a slow contented eye-close · 8 ✓ she reaches at 0 s, card lands ~2.2 s.
 - This fall wording (sideways turn, orientation described by position, no idle start) is the locked jumper for clips 2 and 3.
+
+**Clip 2 — Magician**, job `938c6225-7edc-4979-a555-a78855fd562f`, 42 credits → `videos/09-clip2-mercury-scorpio-magician-480p.mp4`: **fail 2** — card landed upside down for the viewer (title at her end). Fall and ending fine.
+**Clip 3 — Chariot**, job `5e721651-7f40-4bd7-8554-3f5d28424a8c`, 42 credits → `videos/09-clip3-cancer-moon-chariot-480p.mp4`: **fail 2** — upside down again; also a mirror appeared on the back wall (room drift).
+
+Root cause: the model decides the card's orientation itself; wording worked in 1 of 4 takes (clip 1 take 3). Text can't guarantee it.
+
+## Permanent fix: start + end frame (every jumper clip from now on)
+
+Seedance 2.5 accepts `start_image` and `end_image` alongside the references (cost unchanged: 42 credits for 14 s at 480p, checked). The end frame already shows the real card lying the right way up in front of the deck, so the video must finish there; the start frame locks the room (no mirrors) and the deck. Frames: `refs/jumper-frames/` (built free from clip 1 take 3).
+
+Medias per clip: `start_image` 48d2beae… · `end_image` (clip's end frame) · `image_references`: character sheet 86ffbab9… (@image1), the clip's card (@image2), card back 4ad23357… (@image3) · `audio_references`: the clip's end-silence voice. The reading room reference is dropped (the start frame is the room).
+
+Prompt changes from the text-only version: reference key renumbered as above, plus this block at the top:
+"START/END FRAMES: the video begins exactly on the start frame and ends exactly on the end frame. The card that falls is the card lying face-up in the end frame: it lands in exactly that spot and exactly that orientation (title nearest the camera, picture upright for the viewer) and never moves or rotates after landing. The room, lighting and framing stay exactly as in the start frame throughout; no mirrors, nothing added."
