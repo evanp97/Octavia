@@ -2,7 +2,7 @@
 
 Assets (all made free from existing images):
 - Profile photo (both): `brand/profile-photo-1080.png`
-- Facebook cover: `brand/facebook-cover-1640x624.png` (checked against the mobile crop and the profile-photo overlap, bottom left)
+- Facebook cover: `brand/facebook-cover-1640x624.png` (new Page layout: the profile photo sits centre-bottom over the cover, so the cards are on the left, the text on the right and the middle is left clear; redone 29 Sep after the first version had the photo over the tagline)
 - Instagram highlight covers: `brand/ig-highlight-this-week.png` · `ig-highlight-cards.png` · `ig-highlight-friday.png`
 - Instagram Reel covers: `brand/ig-reel-cover-clip1-mars-leo.png` · `…clip2-mercury-scorpio.png` · `…clip3-cancer-moon.png` (1080×1920; the whole scene, card included, sits inside the 3:4 area the profile grid shows)
 
