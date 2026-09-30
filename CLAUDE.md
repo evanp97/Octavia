@@ -33,3 +33,4 @@ This repo holds AI influencer characters: their fixed identity, prompts, scripts
 ## Characters
 
 - **Octavia Gilt** (`characters/octavia-gilt/`) — 58, daily tarot and horoscopes, blunt ex-appraiser oracle.
+- **Wren Calloway** (`characters/wren-calloway/`) — early 30s, portfolio lead for Evan's AI video services. Plays a different role in each concept ad (fictional brands only); not an influencer account.
